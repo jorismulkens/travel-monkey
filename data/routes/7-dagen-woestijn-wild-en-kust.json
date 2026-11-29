@@ -1,0 +1,264 @@
+{
+  "slug": "7-dagen-woestijn-wild-en-kust",
+  "title": "7 dagen woestijn, wild en kust",
+  "kicker": "Avontuurlijke reis door Namibië",
+  "country": "Namibië",
+  "region": "Afrika",
+  "durationDays": 7,
+  "durationLabel": "7 dagen",
+  "travelStyle": "avontuurlijk",
+  "budget": "middel",
+  "budgetNote": "Prijzen kunnen variëren afhankelijk van seizoen en accommodatiekeuze.",
+  "bestTime": "Mei tot oktober",
+  "startPoint": "Windhoek",
+  "endPoint": "Damaraland",
+  "coverImage": "/images/posts/7-dagen-woestijn-wild-en-kust-cover.webp",
+  "coverAlt": "Deze route neemt je mee langs de belangrijkste hoogtepunten van Namibië, van de hoofdstad naar de adembenemende woestijnlandschappen, de Atlantische kust en indrukwekkende wildparken. Een goede mix van natuur, cultuur en avontuur.",
+  "excerpt": "Deze route neemt je mee langs de belangrijkste hoogtepunten van Namibië, van de hoofdstad naar de adembenemende woestijnlandschappen, de Atlantische kust en indrukwekkende wildparken. Een goede mix van natuur, cultuur en avontuur.",
+  "introHeading": "Van hoofdstad tot wildpark en woestijn",
+  "intro": [
+    "Namibië biedt een unieke combinatie van ruige natuur, indrukwekkende woestijnlandschappen en levendige steden. Het land kenmerkt zich door uitgestrekte vlaktes, rode duinen en een rijke verscheidenheid aan wilde dieren.",
+    "Deze reisschema van een week start in Windhoek, de hoofdstad die een interessante mix van moderne voorzieningen en culturele historie biedt. De route voert langs Sossusvlei met zijn iconische zandduinen, de kustplaats Swakopmund en het wereldberoemde Etosha Nationaal Park waar je op safari gaat.",
+    "Ook Damaraland staat op het programma, waar je indrukwekkende rotsgravures en unieke woestijnolifanten kunt zien. Deze reis biedt een evenwichtige combinatie van natuur, cultuur en avontuur en is geschikt voor reizigers die de essentie van Namibië in één week willen ervaren."
+  ],
+  "highlights": [
+    "Bezoek aan de rode zandduinen van Sossusvlei",
+    "Dolfijnen en koloniale sfeer in Swakopmund",
+    "Safari in Etosha Nationaal Park",
+    "Ontdek de rotsgravures in Damaraland",
+    "Start en einde in de levendige hoofdstad Windhoek"
+  ],
+  "stops": [
+    {
+      "id": "windhoek-1",
+      "number": 1,
+      "name": "Windhoek",
+      "area": "Khomas Regio",
+      "coords": [
+        -22.5335601,
+        17.0454775
+      ],
+      "dayLabel": "Dag 1",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-woestijn-wild-en-kust-1.webp",
+      "imageAlt": "Straatbeeld van Windhoek met koloniale gebouwen",
+      "description": "Windhoek is de hoofdstad van Namibië en het bruisende hart van het land. De stad combineert moderne gebouwen met een aangename koloniale sfeer, zichtbaar in onder meer het historische centrum. Bezoekers kunnen hier musea bezoeken, zoals het Independence Memorial Museum, waar de geschiedenis van Namibië op een toegankelijke manier wordt gepresenteerd. Ook zijn er lokale markten waar handwerk, kleding en regionale lekkernijen te vinden zijn. Windhoek is een handige plek om je voor te bereiden op de komende dagen in de natuur, bijvoorbeeld door een huurauto op te halen of laatste benodigdheden te kopen.",
+      "activities": [
+        {
+          "title": "Stadswandeling en marktbezoek",
+          "description": "Ontdek de geschiedenis en cultuur van Windhoek tijdens een wandeltocht langs belangrijke bezienswaardigheden en de lokale markt.",
+          "price": "gratis tot 10 euro"
+        },
+        {
+          "title": "Bezoek aan Independence Memorial Museum",
+          "description": "Leer meer over de bevrijding en geschiedenis van Namibië in dit informatieve museum.",
+          "price": "rond 5 euro"
+        },
+        {
+          "title": "Lokale keuken proeven",
+          "description": "Geniet van Namibische specialiteiten in een lokaal restaurant of bij een foodtruck.",
+          "price": "15-25 euro"
+        }
+      ],
+      "tip": "Maak een wandeling langs de lokale markt en proef Namibische lekkernijen, zoals mopane wormen of biltong."
+    },
+    {
+      "id": "sossusvlei-2",
+      "number": 2,
+      "name": "Sossusvlei",
+      "area": "Namib-Naukluft Nationaal Park",
+      "coords": [
+        -24.7394727,
+        15.2923591
+      ],
+      "dayLabel": "Dag 2-3",
+      "nights": 2,
+      "image": "/images/posts/7-dagen-woestijn-wild-en-kust-2.webp",
+      "imageAlt": "Rode zandduinen in Sossusvlei bij zonsopgang",
+      "description": "Sossusvlei is een van de meest iconische plekken in Namibië, bekend om zijn torenhoge rode zandduinen die fel afsteken tegen de blauwe lucht. De uitgestrekte woestijnvlakte nodigt uit tot wandelen en fotograferen, vooral vroeg in de ochtend wanneer het licht het landschap betovert. Bezoek de beroemde Dune 45, een populaire plek om de duin te beklimmen, of probeer de nog hogere Big Daddy voor een uitdagende klim. Dead Vlei, een oude opgedroogde kleivlakte met karakteristieke dode bomen, is een bijzondere plek waar het contrast tussen natuur en tijd stil lijkt te staan.",
+      "activities": [
+        {
+          "title": "Wandeling naar Dune 45",
+          "description": "Beklim deze beroemde duin voor een prachtig uitzicht over de woestijn.",
+          "price": "Entree Namib-Naukluft Nationaal Park, ongeveer 15-20 euro"
+        },
+        {
+          "title": "Bezoek Dead Vlei",
+          "description": "Verken het droge kleivlaktegebied met oude dode bomen en geniet van het surrealistische landschap.",
+          "price": "inclusief entree park"
+        },
+        {
+          "title": "Ballonvaart boven de woestijn",
+          "description": "Een spectaculaire luchtballontocht biedt unieke vergezichten over het Namib-woestijngebied.",
+          "price": "rond 200-300 euro per persoon"
+        }
+      ],
+      "tip": "Sta vroeg op om de zonsopgang bij de duinen mee te maken; de temperatuur is dan ook aangenamer."
+    },
+    {
+      "id": "swakopmund-3",
+      "number": 3,
+      "name": "Swakopmund",
+      "area": "Erongo Regio",
+      "coords": [
+        -22.6768424,
+        14.528972
+      ],
+      "dayLabel": "Dag 4",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-woestijn-wild-en-kust-3.webp",
+      "imageAlt": "Strand en duinen bij Swakopmund",
+      "description": "Swakopmund is een rustige kustplaats aan de Atlantische Oceaan en staat bekend om zijn Duitse koloniale architectuur. Het is een fijne plek om even te ontspannen na de droge woestijnervaringen. Het milde klimaat en de zee zorgen voor een verfrissende afwisseling. De stad biedt leuke winkels, cafés en restaurants waar verse zeevruchten worden geserveerd. Voor de avonturiers zijn er activiteiten zoals quadrijden over de duinen en sandboarden. Ook zijn er mogelijkheden om met een boot dolfijnen en zeehonden te spotten.",
+      "activities": [
+        {
+          "title": "Quadrijden in de duinen",
+          "description": "Rijd over zandduinen net buiten Swakopmund en ervaar een adrenalinekick.",
+          "price": "rond 50-70 euro"
+        },
+        {
+          "title": "Bezoek Swakopmund Museum",
+          "description": "Leer over de geschiedenis, cultuur en natuur van de regio in dit kleine museum.",
+          "price": "ongeveer 5-7 euro"
+        },
+        {
+          "title": "Boottocht dolfijnen spotten",
+          "description": "Ga mee op een boottocht om zeehonden en dolfijnen te zien langs de kust.",
+          "price": "60-90 euro"
+        }
+      ],
+      "tip": "Neem warme kleding mee; de kust kan koel en winderig zijn, vooral ’s avonds en in de ochtend."
+    },
+    {
+      "id": "etosha-nationaal-park-4",
+      "number": 4,
+      "name": "Etosha Nationaal Park",
+      "area": "Oshikoto Regio",
+      "coords": [
+        0,
+        0
+      ],
+      "dayLabel": "Dag 5-6",
+      "nights": 2,
+      "image": "/images/posts/7-dagen-woestijn-wild-en-kust-4.webp",
+      "imageAlt": "Olifanten bij een waterplaats in Etosha",
+      "description": "Etosha Nationaal Park is een van Afrika’s vooraanstaande wildparken, bekend om zijn grote zoutpan en diverse diersoorten. Het park heeft veel waterplaatsen waar dieren zoals olifanten, neushoorns, leeuwen en giraffen samenkomen, vooral in het droge seizoen. Zelf rijden door het park geeft vrijheid om op eigen tempo dieren te spotten, maar georganiseerde safari’s met gids bieden extra informatie en de kans om ook schuwere dieren te zien. De rust en natuur hier bieden een indrukwekkende ervaring die bijblijft.",
+      "activities": [
+        {
+          "title": "Zelf rijden safari",
+          "description": "Verken het park op eigen houtje en spot wild bij de waterplaatsen.",
+          "price": "Entree park ongeveer 20-30 euro per dag"
+        },
+        {
+          "title": "Geleide safari in open voertuig",
+          "description": "Ontdek het gedrag van de dieren onder begeleiding van een ervaren gids.",
+          "price": "rond 50-70 euro"
+        }
+      ],
+      "tip": "Vertrek vroeg in de ochtend voor een grotere kans om dieren actief te zien en neem voldoende water mee."
+    },
+    {
+      "id": "damaraland-5",
+      "number": 5,
+      "name": "Damaraland",
+      "area": "Kunene Regio",
+      "coords": [
+        -20.3594606,
+        14.9457949
+      ],
+      "dayLabel": "Dag 7",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-woestijn-wild-en-kust-5.webp",
+      "imageAlt": "Rotsgravures bij Twyfelfontein in Damaraland",
+      "description": "Damaraland is een ruig gebied met een prachtig landschap en culturele betekenis. Hier liggen de beroemde rotsgravures van Twyfelfontein die zijn opgenomen op de werelderfgoedlijst van UNESCO. Naast geschiedenis is het landschap indrukwekkend met rotspartijen, valleien en de kans om zeldzame woestijnolifanten te spotten. De combinatie van natuur en cultuur maakt dit een bijzondere afsluiting van de reis. Wandelpaden bieden mogelijkheden om de omgeving te verkennen en de bijzondere sfeer te ervaren.",
+      "activities": [
+        {
+          "title": "Bezoek Twyfelfontein rotsgravures",
+          "description": "Bekijk duizenden oude gravures en leer over de betekenis ervan tijdens een rondleiding.",
+          "price": "rond 10-15 euro"
+        },
+        {
+          "title": "Woestijnolifanten spotten",
+          "description": "Ga op pad met een gids om deze zeldzame olifanten in hun natuurlijke habitat te zien.",
+          "price": "meestal onderdeel van een tour, 30-50 euro"
+        },
+        {
+          "title": "Wandeling door de omgeving",
+          "description": "Ontdek de ruige natuur en bijzondere landschappen rondom Damaraland.",
+          "price": "meestal gratis of klein bedrag voor gids"
+        }
+      ],
+      "tip": "Draag goede wandelschoenen als je de rotstekeningen en omliggende natuur gaat bekijken."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/posts/7-dagen-woestijn-wild-en-kust-1.webp",
+      "alt": "Straatbeeld van Windhoek met koloniale gebouwen",
+      "caption": "Windhoek — Khomas Regio"
+    },
+    {
+      "src": "/images/posts/7-dagen-woestijn-wild-en-kust-2.webp",
+      "alt": "Rode zandduinen in Sossusvlei bij zonsopgang",
+      "caption": "Sossusvlei — Namib-Naukluft Nationaal Park"
+    },
+    {
+      "src": "/images/posts/7-dagen-woestijn-wild-en-kust-3.webp",
+      "alt": "Strand en duinen bij Swakopmund",
+      "caption": "Swakopmund — Erongo Regio"
+    },
+    {
+      "src": "/images/posts/7-dagen-woestijn-wild-en-kust-4.webp",
+      "alt": "Olifanten bij een waterplaats in Etosha",
+      "caption": "Etosha Nationaal Park — Oshikoto Regio"
+    },
+    {
+      "src": "/images/posts/7-dagen-woestijn-wild-en-kust-5.webp",
+      "alt": "Rotsgravures bij Twyfelfontein in Damaraland",
+      "caption": "Damaraland — Kunene Regio"
+    }
+  ],
+  "practical": [
+    {
+      "label": "Vervoer",
+      "value": "Huurauto wordt aanbevolen voor flexibiliteit en kosten liggen rond 40-70 euro per dag."
+    },
+    {
+      "label": "Verblijf",
+      "value": "Lodges en guesthouses variëren van eenvoudig tot middenklasse, verwacht 50-120 euro per nacht."
+    },
+    {
+      "label": "Budget",
+      "value": "Gemiddeld 70-120 euro per dag inclusief eten, vervoer en activiteiten."
+    },
+    {
+      "label": "Beste reistijd",
+      "value": "Droge wintermaanden mei tot oktober zijn ideaal voor safari’s en woestijnbezoeken."
+    },
+    {
+      "label": "Geld en internet",
+      "value": "Betaal contant in Namibische dollars of Zuid-Afrikaanse rand; wifi is beperkt buiten de steden."
+    }
+  ],
+  "packing": [
+    "Stevige wandelschoenen",
+    "Zonnehoed en zonnebrand",
+    "Warme jas voor koele avonden",
+    "Camera met zoomlens",
+    "Herbruikbare waterfles",
+    "Lichte kleding voor overdag",
+    "Zwempak voor kustbezoek",
+    "Insectenspray",
+    "Reisstekker (type M)"
+  ],
+  "closingNote": "Namibië combineert indrukwekkende natuur met een relaxte sfeer en rijke cultuur. Deze week geeft een mooie indruk van de diversiteit die het land te bieden heeft. Zorg voor een goede planning en geniet van de verschillende landschappen, van woestijn tot kust en wildpark. Neem de tijd bij elke stop om de omgeving echt in je op te nemen.",
+  "continent": "afrika",
+  "author": "Redactie",
+  "generated": true,
+  "createdAt": "2026-11-29",
+  "topicKey": "namibie:reisroute:1-week",
+  "imageCredit": {
+    "name": "stofinho",
+    "url": "https://pixabay.com/photos/camel-sahara-sand-dunes-desert-8430227/",
+    "source": "Pixabay"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "slug": "14-dagen-van-andes-tot-fjorden",
+  "title": "14 dagen van Andes tot fjorden",
+  "kicker": "Ontdek diverse landschappen en culturen",
+  "country": "Chili",
+  "region": "Zuid-Amerika",
+  "durationDays": 14,
+  "durationLabel": "14 dagen",
+  "travelStyle": "avontuurlijk en cultureel",
+  "budget": "middel",
+  "budgetNote": "Prijzen kunnen variëren per seizoen en beschikbaarheid, richtprijzen zijn indicatief.",
+  "bestTime": "september tot april",
+  "startPoint": "Santiago",
+  "endPoint": "Chiloé",
+  "coverImage": "/images/posts/14-dagen-van-andes-tot-fjorden-cover.webp",
+  "coverAlt": "Een veelzijdige reis langs bruisende steden, kleurrijke kustplaatsen, het droge noorden, Patagonische natuur en mysterieus eilandleven.",
+  "excerpt": "Een veelzijdige reis langs bruisende steden, kleurrijke kustplaatsen, het droge noorden, Patagonische natuur en mysterieus eilandleven.",
+  "introHeading": "Van stad naar fjorden en eilanden",
+  "intro": [
+    "Deze reis biedt een brede kennismaking met Chili, waarbij verschillende landschappen en culturen aan bod komen. Vanaf de hoofdstad Santiago met haar mix van modern en traditioneel, gaat het via een levendige kustplaats en een indrukwekkende woestijn naar de ruige natuur in het zuiden.",
+    "De Atacama-woestijn toont een surrealistisch landschap dat contrasteert met het ruige en groene Patagonië. Het nationale park Torres del Paine staat bekend om zijn imposante bergen, gletsjers en heldere meren, een must voor natuurliefhebbers die van wandelen en stilte houden.",
+    "De afsluiting op het eiland Chiloé brengt je in een wereld van houten kerken, kleurrijke huizen op palen en een unieke eilandcultuur. Zo ervaar je het diverse karakter van Chili in 14 dagen, met voldoende tijd om elke plek te verkennen en te genieten van de lokale sfeer."
+  ],
+  "highlights": [
+    "Santiago's stadsleven en uitzicht vanaf Cerro San Cristóbal",
+    "Street art en havenleven in Valparaíso",
+    "Sterrenkijken en zoutvlakten in Atacama",
+    "Trekking door Torres del Paine National Park met berglandschappen",
+    "Traditionele houten kerken en eilandleven op Chiloé"
+  ],
+  "stops": [
+    {
+      "id": "santiago-1",
+      "number": 1,
+      "name": "Santiago",
+      "area": "Centraal Chili",
+      "coords": [
+        -33.4376995,
+        -70.6510671
+      ],
+      "dayLabel": "Dag 1-3",
+      "nights": 3,
+      "image": "/images/posts/14-dagen-van-andes-tot-fjorden-1.webp",
+      "imageAlt": "Uitzicht op Santiago met Andes op de achtergrond",
+      "description": "De hoofdstad van Chili combineert moderne stadssfeer met historische wijken. Santiago biedt musea, parken en uitzichtpunten zoals Cerro San Cristóbal. De levendige markten en cafés laten het lokale leven goed zien. Overdag is er volop te ontdekken, van de Plaza de Armas tot de Barrio Bellavista met zijn kunst en restaurants. De stad is een goede start om te wennen aan de Chileense cultuur en keuken.",
+      "activities": [
+        {
+          "title": "Bezoek Cerro San Cristóbal",
+          "description": "Met de kabelbaan of te voet naar dit uitzichtpunt voor panoramische vergezichten.",
+          "price": "5-10 euro"
+        },
+        {
+          "title": "Museo de la Memoria",
+          "description": "Museum over de recente geschiedenis van Chili, indrukwekkend en informatief.",
+          "price": "Gratis tot 5 euro"
+        },
+        {
+          "title": "Wandeling door Barrio Bellavista",
+          "description": "Ontdek street art, boetiekjes en lokale restaurants.",
+          "price": "Gratis"
+        }
+      ],
+      "tip": "Koop een kaart voor het openbaar vervoer om makkelijk en goedkoop te reizen door de stad."
+    },
+    {
+      "id": "valparaiso-2",
+      "number": 2,
+      "name": "Valparaíso",
+      "area": "Centraal Chili",
+      "coords": [
+        -33.0458456,
+        -71.6196749
+      ],
+      "dayLabel": "Dag 4-5",
+      "nights": 2,
+      "image": "/images/posts/14-dagen-van-andes-tot-fjorden-2.webp",
+      "imageAlt": "Kleurrijke huizen in Valparaíso aan de kust",
+      "description": "Deze havenstad staat bekend om haar kleurrijke huizen, steile straten en levendige kunstscene. Het is een plek waar cultuur en zee samenkomen. Wandel langs de kades, bezoek de kleine musea en geniet van het uitzicht over de oceaan. De historische funiculars maken het makkelijk om tussen de heuvels te reizen. Valparaíso is ook een fijne plek om de lokale keuken, zoals verse zeevruchten, te proeven.",
+      "activities": [
+        {
+          "title": "Funicular ritten",
+          "description": "Ontdek de stad via de historische kabelbaantjes.",
+          "price": "1-3 euro per rit"
+        },
+        {
+          "title": "Street art tour",
+          "description": "Wandel langs de mooiste muurschilderingen met een gids of op eigen houtje.",
+          "price": "Gratis tot 15 euro"
+        },
+        {
+          "title": "Bezoek Museo de Bellas Artes",
+          "description": "Verken Chileense kunst en cultuur in een sfeervol pand.",
+          "price": "2-6 euro"
+        }
+      ],
+      "tip": "Draag stevige schoenen voor de steile straatjes en plan een bezoek aan de uitkijkpunten in de ochtend voor het beste licht."
+    },
+    {
+      "id": "san-pedro-de-atacama-3",
+      "number": 3,
+      "name": "San Pedro de Atacama",
+      "area": "Noordelijk Chili",
+      "coords": [
+        -23.3545489,
+        -67.9026571
+      ],
+      "dayLabel": "Dag 6-8",
+      "nights": 3,
+      "image": "/images/posts/14-dagen-van-andes-tot-fjorden-3.webp",
+      "imageAlt": "Zoutvlakte met bergen in Atacama",
+      "description": "Deze kleine woestijnplaats is de ideale uitvalsbasis voor het ontdekken van de Atacama-woestijn. Ruwe landschappen, zoutvlaktes, geisers en heldere sterrenhemels kenmerken het gebied. Het dorp zelf heeft een relaxte sfeer met cafés, kleine marktjes en ambachtelijke winkels. Activiteiten variëren van dagtochten naar het Valle de la Luna tot avondexcursies om sterren te kijken in een van de meest heldere luchten ter wereld.",
+      "activities": [
+        {
+          "title": "Valle de la Luna tour",
+          "description": "Halve dag excursie door het maanachtige landschap met gids.",
+          "price": "20-40 euro"
+        },
+        {
+          "title": "Sterrenkijken met telescoop",
+          "description": "Avondtour naar een observatorium in de woestijn.",
+          "price": "35-60 euro"
+        },
+        {
+          "title": "Bezoek El Tatio geisers",
+          "description": "Vroeg in de ochtend, indrukwekkend natuurfenomeen met hete bronnen.",
+          "price": "30-50 euro"
+        }
+      ],
+      "tip": "Drink voldoende water en draag een goede zonnebrand, want de zon is sterk en het klimaat droog."
+    },
+    {
+      "id": "torres-del-paine-4",
+      "number": 4,
+      "name": "Torres del Paine",
+      "area": "Patagonië",
+      "coords": [
+        -51.0827249,
+        -72.9254451
+      ],
+      "dayLabel": "Dag 9-11",
+      "nights": 3,
+      "image": "/images/posts/14-dagen-van-andes-tot-fjorden-4.webp",
+      "imageAlt": "Torres del Paine bergen en meren",
+      "description": "Torres del Paine National Park is een indrukwekkend natuurgebied dat bekendstaat om zijn spectaculaire bergen, gletsjers, heldere meren en uitgestrekte bossen. Het park nodigt uit tot diverse wandelingen, van korte tochten tot intensieve trekkings. Naast spectaculaire landschappen is er volop kans om bijzondere dieren te zien, zoals guanaco’s, condors en zelfs puma’s. De wisselende weersomstandigheden vragen echter wel om een goede voorbereiding met geschikte kleding en uitrusting.",
+      "activities": [
+        {
+          "title": "Dagwandeling naar de Torres",
+          "description": "Moeilijke maar belonende hike naar de iconische granieten torens.",
+          "price": "Gratis, alleen parktoegang circa 20-30 euro"
+        },
+        {
+          "title": "Boottocht op Lago Grey",
+          "description": "Bekijk indrukwekkende gletsjers en drijvende ijsbergen vanaf het water.",
+          "price": "45-70 euro"
+        },
+        {
+          "title": "Wildlife spotten met gids",
+          "description": "Spot wilde dieren in hun natuurlijke omgeving, inclusief zeldzame soorten.",
+          "price": "25-40 euro"
+        }
+      ],
+      "tip": "Plan wandelingen vroeg in de ochtend om de drukte te vermijden en geniet van het mooiste licht."
+    },
+    {
+      "id": "chiloe-5",
+      "number": 5,
+      "name": "Chiloé",
+      "area": "Zuid-Chili",
+      "coords": [
+        -42.5978086,
+        -73.959118
+      ],
+      "dayLabel": "Dag 12-14",
+      "nights": 3,
+      "image": "/images/posts/14-dagen-van-andes-tot-fjorden-5.webp",
+      "imageAlt": "Kerk en palafitos in Chiloé",
+      "description": "Chiloé is een eiland met een eigen karakter binnen Chili. De houten kerken, sommige op de Werelderfgoedlijst, en de kleurrijke huizen op palen aan het water bepalen het landschap. Het eiland heeft een rijke folklore en een unieke keuken, met gerechten als curanto. Wandelen door kleine dorpjes, vogels spotten en de rust van het eilandleven maken het een fijne plek om de reis af te sluiten en tot rust te komen.",
+      "activities": [
+        {
+          "title": "Bezoek kerkjes van Chiloé",
+          "description": "Verken diverse houten kerken verspreid over het eiland.",
+          "price": "Gratis tot 3 euro"
+        },
+        {
+          "title": "Wandeling door Castro",
+          "description": "Ontdek de kleinschalige hoofdstad met kleurrijke palafitos en markt.",
+          "price": "Gratis"
+        },
+        {
+          "title": "Boottocht langs de eilanden",
+          "description": "Zie zeeleeuwen en verschillende vogelsoorten rondom Chiloé.",
+          "price": "25-50 euro"
+        }
+      ],
+      "tip": "Probeer lokale gerechten zoals curanto, een traditionele stoofpot met zeevruchten en vlees."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/posts/14-dagen-van-andes-tot-fjorden-1.webp",
+      "alt": "Uitzicht op Santiago met Andes op de achtergrond",
+      "caption": "Santiago — Centraal Chili"
+    },
+    {
+      "src": "/images/posts/14-dagen-van-andes-tot-fjorden-2.webp",
+      "alt": "Kleurrijke huizen in Valparaíso aan de kust",
+      "caption": "Valparaíso — Centraal Chili"
+    },
+    {
+      "src": "/images/posts/14-dagen-van-andes-tot-fjorden-3.webp",
+      "alt": "Zoutvlakte met bergen in Atacama",
+      "caption": "San Pedro de Atacama — Noordelijk Chili"
+    },
+    {
+      "src": "/images/posts/14-dagen-van-andes-tot-fjorden-4.webp",
+      "alt": "Torres del Paine bergen en meren",
+      "caption": "Torres del Paine — Patagonië"
+    },
+    {
+      "src": "/images/posts/14-dagen-van-andes-tot-fjorden-5.webp",
+      "alt": "Kerk en palafitos in Chiloé",
+      "caption": "Chiloé — Zuid-Chili"
+    }
+  ],
+  "practical": [
+    {
+      "label": "Vervoer",
+      "value": "Binnenlandse vluchten en langeafstandsbussen, kosten tussen 50 en 150 euro per traject."
+    },
+    {
+      "label": "Verblijf",
+      "value": "Hostels en middenklasse hotels, 30 tot 70 euro per nacht."
+    },
+    {
+      "label": "Budget",
+      "value": "Dagelijks 40 tot 70 euro voor eten, activiteiten en vervoer."
+    },
+    {
+      "label": "Beste reistijd",
+      "value": "September tot april voor milde temperaturen en minder regen."
+    },
+    {
+      "label": "Geld en internet",
+      "value": "Bancontact werkt beperkt, pinpassen worden geaccepteerd. Internet is beschikbaar in steden, op het platteland minder."
+    }
+  ],
+  "packing": [
+    "Wandelschoenen",
+    "Laagjes kleding",
+    "Zonnebrandcrème",
+    "Hoed of pet",
+    "Waterfles",
+    "Regenjas",
+    "Camera",
+    "Warme jas voor Patagonië",
+    "Lichte rugzak voor dagtochten"
+  ],
+  "closingNote": "Deze route laat je kennismaken met de veelzijdigheid van Chili in twee weken. Van de stad tot de woestijn en van ruige natuur in Patagonië tot het unieke eilandleven op Chiloé. Met een goede voorbereiding en een open blik kan deze reis prachtige herinneringen opleveren. De afwisseling tussen cultuur, natuur en avontuur maakt het een complete ervaring.",
+  "continent": "zuid-amerika",
+  "author": "Redactie",
+  "generated": true,
+  "createdAt": "2026-11-29",
+  "topicKey": "chili:reisroute:2-weken",
+  "imageCredit": {
+    "name": "12410814",
+    "url": "https://pixabay.com/photos/waterfall-moutains-water-landscape-5028130/",
+    "source": "Pixabay"
+  }
+}

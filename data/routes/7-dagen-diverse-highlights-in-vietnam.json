@@ -1,0 +1,269 @@
+{
+  "slug": "7-dagen-diverse-highlights-in-vietnam",
+  "title": "7 dagen diverse highlights in Vietnam",
+  "kicker": "Ontdek cultuur, natuur en stad",
+  "country": "Vietnam",
+  "region": "Azië",
+  "durationDays": 7,
+  "durationLabel": "7 dagen",
+  "travelStyle": "cultuur en natuur",
+  "budget": "€600 - €900",
+  "budgetNote": "Afhankelijk van vervoerkeuze en eetlocaties, verblijf in middenklasse hotels of guesthouses.",
+  "bestTime": "februari tot april en augustus tot oktober",
+  "startPoint": "Hanoi",
+  "endPoint": "Ho Chi Minhstad",
+  "coverImage": "/images/posts/7-dagen-diverse-highlights-in-vietnam-cover.webp",
+  "coverAlt": "Een compacte reis door Vietnam, van de historische stad Hanoi en het natuurschoon van Ha Long Bay en Ninh Binh, via het charmante Hoi An, tot de levendige metropool Ho Chi Minhstad.",
+  "excerpt": "Een compacte reis door Vietnam, van de historische stad Hanoi en het natuurschoon van Ha Long Bay en Ninh Binh, via het charmante Hoi An, tot de levendige metropool Ho Chi Minhstad.",
+  "introHeading": "Van noord naar zuid ontdekken",
+  "intro": [
+    "Vietnam biedt een afwisselende mix van cultuur, natuur en bruisende steden. Deze route voert je in een week langs een aantal van de bekendste plekken van het land, waarbij je zowel het traditionele als het moderne Vietnam ervaart.",
+    "Begin in Hanoi, de hoofdstad met haar rijke geschiedenis en levendige oude wijk. Daarna brengt een boottocht je door de indrukwekkende karstlandschappen van Ha Long Bay, gevolgd door het groene Ninh Binh waar je het platteland ontdekt.",
+    "Vervolg je reis naar het sfeervolle Hoi An met zijn historische centrum en rustige omgeving, om te eindigen in het zuidelijke Ho Chi Minhstad, een stad vol energie, cultuur en smakelijk straateten."
+  ],
+  "highlights": [
+    "Wandelen door de oude wijk van Hanoi",
+    "Boottocht door de karstbergen van Ha Long Bay",
+    "Fietsen tussen rijstvelden in Ninh Binh",
+    "Verkennen van de oude stad in Hoi An",
+    "Streetfood proeven in Ho Chi Minhstad"
+  ],
+  "stops": [
+    {
+      "id": "hanoi-1",
+      "number": 1,
+      "name": "Hanoi",
+      "area": "Noord-Vietnam",
+      "coords": [
+        21.0283334,
+        105.854041
+      ],
+      "dayLabel": "Dag 1-2",
+      "nights": 2,
+      "image": "/images/posts/7-dagen-diverse-highlights-in-vietnam-1.webp",
+      "imageAlt": "Straatbeeld oude wijk Hanoi",
+      "description": "Hanoi is de hoofdstad van Vietnam en staat bekend om haar levendige straatleven, koloniale architectuur en rijke geschiedenis. De oude wijk is een doolhof van smalle straatjes met markten, tempels en gezellige cafés. Hier komt de Vietnamese cultuur goed tot leven, met straatverkopers en lokale bewoners die hun dagelijkse bezigheden uitvoeren. Bezoek het Hoan Kiem-meer, waar locals hun ochtendgymnastiek doen, en het indrukwekkende Ho Chi Minh Mausoleum. De stad heeft een bijzondere mix van oud en nieuw, met rustige tempels en drukke moderne wijken.",
+      "activities": [
+        {
+          "title": "Wandeling oude wijk",
+          "description": "Verken de smalle straatjes van de oude wijk met een gids of op eigen gelegenheid.",
+          "price": "gratis tot 15 euro voor gids"
+        },
+        {
+          "title": "Bezoek Ho Chi Minh Mausoleum",
+          "description": "Leer over de Vietnamese geschiedenis en bezoek het mausoleum van de leider Ho Chi Minh.",
+          "price": "gratis"
+        },
+        {
+          "title": "Fietstocht rond het Hoan Kiem-meer",
+          "description": "Huur een fiets en ontdek het meer en de omgeving op een ontspannen manier.",
+          "price": "5-10 euro"
+        }
+      ],
+      "tip": "Probeer de lokale specialiteit 'pho' bij een klein eettentje in de oude wijk voor een authentieke ervaring."
+    },
+    {
+      "id": "ha-long-bay-2",
+      "number": 2,
+      "name": "Ha Long Bay",
+      "area": "Noord-Vietnam",
+      "coords": [
+        20.9084384,
+        107.0682782
+      ],
+      "dayLabel": "Dag 3",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-diverse-highlights-in-vietnam-2.webp",
+      "imageAlt": "Boottocht Ha Long Bay met karstbergen",
+      "description": "Ha Long Bay staat bekend om haar imposante kalkstenen karstformaties die uit het water oprijzen. Een boottocht over de baai is de beste manier om dit natuurgebied te ontdekken. Tijdens de vaartocht vaar je langs talloze eilandjes, grotten en rustige stranden. Het water is rustig en perfect om te kajakken of te zwemmen bij een van de kleine strandjes. Overnachten kan op een boot, wat een bijzondere ervaring is onder de sterrenhemel.",
+      "activities": [
+        {
+          "title": "Dagboottocht Ha Long Bay",
+          "description": "Rondvaart door de baai met stops bij grotten en eilandjes.",
+          "price": "40-60 euro"
+        },
+        {
+          "title": "Kajakken",
+          "description": "Verken de baai vanaf het water en ontdek verborgen plekken.",
+          "price": "10-20 euro"
+        },
+        {
+          "title": "Zwemmen aan strandjes",
+          "description": "Neem een verfrissende duik op rustige plekken tijdens de boottocht.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Kies voor een dagtour met kajakmogelijkheden om de baai actief te verkennen."
+    },
+    {
+      "id": "ninh-binh-3",
+      "number": 3,
+      "name": "Ninh Binh",
+      "area": "Noord-Vietnam",
+      "coords": [
+        20.2420727,
+        105.974559
+      ],
+      "dayLabel": "Dag 4",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-diverse-highlights-in-vietnam-3.webp",
+      "imageAlt": "Boottocht Tam Coc Ninh Binh",
+      "description": "Ninh Binh wordt wel het 'Halong Bay op het land' genoemd vanwege de spectaculaire karstlandschappen die uit de rijstvelden oprijzen. Het gebied is ideaal om te fietsen of te wandelen langs kleine dorpjes en langs rivieren. Een boottocht door de smalle waterwegen van Tam Coc is erg populair. Hier vaar je onder kalkstenen rotsen door en langs rijstvelden. De rust en het groen maken Ninh Binh een fijne plek om even te ontspannen en het landelijke Vietnam te ervaren.",
+      "activities": [
+        {
+          "title": "Boottocht Tam Coc",
+          "description": "Vaar door groene valleien en onder kalkstenen rotsen door.",
+          "price": "10-15 euro"
+        },
+        {
+          "title": "Fietsen rond Ninh Binh",
+          "description": "Verken het platteland en rijstvelden per fiets.",
+          "price": "5-10 euro"
+        },
+        {
+          "title": "Bezoek Bai Dinh-tempel",
+          "description": "Ontdek een groot tempelcomplex vlakbij Ninh Binh.",
+          "price": "3-5 euro"
+        }
+      ],
+      "tip": "Huur een fiets om de omgeving op eigen tempo te verkennen en de kleine dorpjes te bezoeken."
+    },
+    {
+      "id": "hoi-an-4",
+      "number": 4,
+      "name": "Hoi An",
+      "area": "Centraal-Vietnam",
+      "coords": [
+        15.8880397,
+        108.3367883
+      ],
+      "dayLabel": "Dag 5-6",
+      "nights": 2,
+      "image": "/images/posts/7-dagen-diverse-highlights-in-vietnam-4.webp",
+      "imageAlt": "Straat in oude binnenstad Hoi An met lampionnen",
+      "description": "Hoi An is een charmante stad met een goed bewaard gebleven oude binnenstad, die op de werelderfgoedlijst van Unesco staat. Straten met geelgekleurde huizen, gezellige cafés en kleine boetiekjes maken het een prettige plek om te wandelen. Vooral in de avond is Hoi An sfeervol door de verlichting met kleurrijke lampionnen. Fietsen door de rijstvelden net buiten de stad is een aanrader. Ook het strand ligt dichtbij voor een frisse duik of ontspannen middag.",
+      "activities": [
+        {
+          "title": "Rondwandeling oude stad",
+          "description": "Ontdek historische gebouwen en sfeervolle straatjes.",
+          "price": "2-5 euro toegangsprijs"
+        },
+        {
+          "title": "Fietstocht rijstvelden",
+          "description": "Verken het landelijke gebied rond Hoi An per fiets.",
+          "price": "5-10 euro"
+        },
+        {
+          "title": "Stranddag bij An Bang Beach",
+          "description": "Ontspan aan het strand vlakbij Hoi An.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Bezoek de oude stad vroeg in de ochtend om de drukte te vermijden en de sfeer te proeven."
+    },
+    {
+      "id": "ho-chi-minhstad-5",
+      "number": 5,
+      "name": "Ho Chi Minhstad",
+      "area": "Zuid-Vietnam",
+      "coords": [
+        10.7737261,
+        106.7166008
+      ],
+      "dayLabel": "Dag 7",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-diverse-highlights-in-vietnam-5.webp",
+      "imageAlt": "Straatbeeld Ho Chi Minhstad met markt",
+      "description": "Ho Chi Minhstad, voorheen Saigon, is de grootste stad van Vietnam en bruisend van energie. Moderne wolkenkrabbers staan naast Franse koloniale gebouwen en levendige markten. Bezoek het War Remnants Museum voor inzicht in de recente geschiedenis en wandel over de drukke markt van Ben Thanh. Het straateten is hier gevarieerd en smakelijk. Hoewel het een grote stad is, zijn er ook rustige parken waar je kunt ontsnappen aan de drukte.",
+      "activities": [
+        {
+          "title": "Bezoek War Remnants Museum",
+          "description": "Leer over de oorlogsgeschiedenis van Vietnam.",
+          "price": "2-5 euro"
+        },
+        {
+          "title": "Wandeling Ben Thanh Markt",
+          "description": "Verken een van de bekendste markten van de stad.",
+          "price": "gratis"
+        },
+        {
+          "title": "Streetfood tour in de avond",
+          "description": "Proef lokale gerechten op straat tijdens een begeleide tour.",
+          "price": "15-30 euro"
+        }
+      ],
+      "tip": "Probeer het streetfood in de avond op de levendige straten rondom Bui Vien straat."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/posts/7-dagen-diverse-highlights-in-vietnam-1.webp",
+      "alt": "Straatbeeld oude wijk Hanoi",
+      "caption": "Hanoi — Noord-Vietnam"
+    },
+    {
+      "src": "/images/posts/7-dagen-diverse-highlights-in-vietnam-2.webp",
+      "alt": "Boottocht Ha Long Bay met karstbergen",
+      "caption": "Ha Long Bay — Noord-Vietnam"
+    },
+    {
+      "src": "/images/posts/7-dagen-diverse-highlights-in-vietnam-3.webp",
+      "alt": "Boottocht Tam Coc Ninh Binh",
+      "caption": "Ninh Binh — Noord-Vietnam"
+    },
+    {
+      "src": "/images/posts/7-dagen-diverse-highlights-in-vietnam-4.webp",
+      "alt": "Straat in oude binnenstad Hoi An met lampionnen",
+      "caption": "Hoi An — Centraal-Vietnam"
+    },
+    {
+      "src": "/images/posts/7-dagen-diverse-highlights-in-vietnam-5.webp",
+      "alt": "Straatbeeld Ho Chi Minhstad met markt",
+      "caption": "Ho Chi Minhstad — Zuid-Vietnam"
+    }
+  ],
+  "practical": [
+    {
+      "label": "Vervoer",
+      "value": "Binnenlandse vluchten tussen Hanoi, Da Nang (voor Hoi An) en Ho Chi Minhstad kosten ongeveer 30-70 euro per traject. Openbaar vervoer en taxi's zijn betaalbaar met kosten van 1-10 euro per rit in steden."
+    },
+    {
+      "label": "Verblijf",
+      "value": "Middenklasse hotels en guesthouses variëren van 20-50 euro per nacht. Eenvoudige hostels zijn goedkoper, luxe hotels aanzienlijk duurder."
+    },
+    {
+      "label": "Budget",
+      "value": "Dagelijkse kosten voor eten, vervoer en activiteiten liggen tussen 30 en 60 euro, afhankelijk van keuzes."
+    },
+    {
+      "label": "Beste reistijd",
+      "value": "Februari tot april en augustus tot oktober bieden aangename temperaturen en minder neerslag."
+    },
+    {
+      "label": "Geld en internet",
+      "value": "Cash is veelgebruikt, pinnen is mogelijk in steden. Lokale simkaarten met data kosten rond 5-15 euro."
+    }
+  ],
+  "packing": [
+    "Lichte kleding voor warm klimaat",
+    "Stevige wandelschoenen of sneakers",
+    "Regenjas of poncho",
+    "Zwemkleding",
+    "Zonnehoed of pet",
+    "Zonnebrandcrème",
+    "Adapter voor stopcontacten",
+    "Persoonlijke medicatie",
+    "Lichte rugzak voor dagtochten"
+  ],
+  "closingNote": "Vietnam biedt in een week een mooie mix van cultuur, natuur en stad. Deze route laat je noord en zuid van het land kennismaken met verschillende kanten van het land. Met een goede planning haal je het maximale uit de korte tijd. Vergeet niet om onderweg lokale gerechten te proeven en open te staan voor de vriendelijke Vietnamese gastvrijheid.",
+  "continent": "azie",
+  "author": "Redactie",
+  "generated": true,
+  "createdAt": "2026-11-29",
+  "topicKey": "vietnam:reisroute:1-week",
+  "imageCredit": {
+    "name": "Pexels",
+    "url": "https://pixabay.com/photos/bible-book-highlighter-pages-text-1867195/",
+    "source": "Pixabay"
+  }
+}

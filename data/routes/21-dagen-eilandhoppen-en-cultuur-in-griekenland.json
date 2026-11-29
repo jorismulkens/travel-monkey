@@ -1,0 +1,269 @@
+{
+  "slug": "21-dagen-eilandhoppen-en-cultuur-in-griekenland",
+  "title": "21 dagen eilandhoppen en cultuur in Griekenland",
+  "kicker": "Ontdek historie en azuurblauwe zee",
+  "country": "Griekenland",
+  "region": "Europa",
+  "durationDays": 21,
+  "durationLabel": "21 dagen",
+  "travelStyle": "Cultureel en ontspannen",
+  "budget": "€1500-€2500",
+  "budgetNote": "Prijzen zijn indicatief en afhankelijk van seizoen en voorkeuren",
+  "bestTime": "Mei tot oktober",
+  "startPoint": "Athene",
+  "endPoint": "Peloponnesos",
+  "coverImage": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-cover.webp",
+  "coverAlt": "Een 21-daagse reis door Griekenland langs historische steden en idyllische eilanden, met een goede mix van cultuur, natuur en ontspanning. Van Athene tot Peloponnesos, ontdek het rijke erfgoed en de prachtige zee.",
+  "excerpt": "Een 21-daagse reis door Griekenland langs historische steden en idyllische eilanden, met een goede mix van cultuur, natuur en ontspanning. Van Athene tot Peloponnesos, ontdek het rijke erfgoed en de prachtige zee.",
+  "introHeading": "Van stad naar azuurblauwe eilanden",
+  "intro": [
+    "Deze reis neemt je mee langs vijf bijzondere bestemmingen in Griekenland, waarbij cultuur, natuur en ontspanning hand in hand gaan.",
+    "Start in Athene, de bakermat van de westerse beschaving, met haar indrukwekkende archeologie en levendige stadsleven.",
+    "Vervolgens brengt de route je via charmante eilanden als Naxos, Santorini en Kreta naar het groene en ruige schiereiland Peloponnesos. Elke plek heeft haar eigen karakter en bezienswaardigheden, perfect voor een mix van actieve dagen en momenten om bij te komen."
+  ],
+  "highlights": [
+    "Bezoek aan de Akropolis en het oude Agora in Athene",
+    "Wandeling over de caldera van Santorini met uitzicht op de vulkaan",
+    "Ontdek de historische paleizen en stranden op Kreta",
+    "Authentiek eilandgevoel en landbouwlandschap op Naxos",
+    "Het ruige binnenland en kustlijn van Peloponnesos met middeleeuwse kastelen"
+  ],
+  "stops": [
+    {
+      "id": "athene-1",
+      "number": 1,
+      "name": "Athene",
+      "area": "Attica",
+      "coords": [
+        37.9755648,
+        23.7348324
+      ],
+      "dayLabel": "Dag 1-4",
+      "nights": 4,
+      "image": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-1.webp",
+      "imageAlt": "Akropolis in Athene bij zonsondergang",
+      "description": "Athene vormt een ideale startplek voor deze reis. De stad combineert het oude met het moderne en nodigt uit tot het ontdekken van duizenden jaren geschiedenis. Bezoek de wereldberoemde Akropolis en het bijbehorende museum om inzicht te krijgen in de klassieke Griekse cultuur. Daarnaast zijn er sfeervolle wijken zoals Plaka en Monastiraki waar je kunt dwalen langs kleine winkeltjes, tavernes en terrasjes. De stad heeft ook diverse parken en groene plekken om te ontspannen na een drukke dag.",
+      "activities": [
+        {
+          "title": "Bezoek Akropolis en museum",
+          "description": "Toegang tot de Akropolis en het nabijgelegen museum met oude kunstvoorwerpen.",
+          "price": "15-25 euro"
+        },
+        {
+          "title": "Wandeling door Plaka",
+          "description": "Ontdek de oude wijken met geplaveide straatjes en lokale winkeltjes, gratis toegang.",
+          "price": "Gratis"
+        },
+        {
+          "title": "Museum voor Griekse Geschiedenis",
+          "description": "Kijk naar exposities over de klassieke en moderne tijd van Griekenland.",
+          "price": "10-15 euro"
+        }
+      ],
+      "tip": "Koop een Akropolis-combiticket zodat je meerdere archeologische sites voordelig kunt bezoeken."
+    },
+    {
+      "id": "naxos-2",
+      "number": 2,
+      "name": "Naxos",
+      "area": "Cycladen",
+      "coords": [
+        37.0600105,
+        25.4707567
+      ],
+      "dayLabel": "Dag 5-8",
+      "nights": 4,
+      "image": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-2.webp",
+      "imageAlt": "Strand bij Naxos met helder water",
+      "description": "Naxos is het grootste eiland van de Cycladen en staat bekend om haar vruchtbare landbouw, uitgestrekte stranden en charmante dorpjes. Hier kun je het authentieke Griekse eilandleven ervaren zonder de drukte van toeristische hotspots. Cultuurliefhebbers kunnen tempels en kastelen bezoeken, terwijl natuurliefhebbers wandelroutes door het binnenland volgen. Het eiland biedt een mooie combinatie van cultuur, natuur en ontspanning aan zee. Lokale markten en traditionele tavernes maken het plaatje compleet.",
+      "activities": [
+        {
+          "title": "Bezoek Portara poort",
+          "description": "Ontdek de oude tempelpoort met uitzicht op zee, toegang is gratis.",
+          "price": "Gratis"
+        },
+        {
+          "title": "Wandeling door het binnenland",
+          "description": "Volg een route langs traditionele dorpjes en landbouwgrond.",
+          "price": "Gratis"
+        },
+        {
+          "title": "Stranddag op Agios Prokopios",
+          "description": "Geniet van het zandstrand en helder water, met mogelijkheden voor watersport.",
+          "price": "Gratis tot 20 euro voor watersport"
+        }
+      ],
+      "tip": "Huur een scooter of auto om het eiland op eigen tempo te verkennen, vooral het binnenland is minder goed bereikbaar met het openbaar vervoer."
+    },
+    {
+      "id": "santorini-3",
+      "number": 3,
+      "name": "Santorini",
+      "area": "Cycladen",
+      "coords": [
+        36.4071112,
+        25.4566637
+      ],
+      "dayLabel": "Dag 9-12",
+      "nights": 4,
+      "image": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-3.webp",
+      "imageAlt": "Uitzicht op caldera Santorini bij zonsondergang",
+      "description": "Santorini is een van de bekendste Griekse eilanden en staat vooral bekend om haar indrukwekkende caldera, de vulkaankrater die onder water is gezakt. De pittoreske dorpjes zoals Oia en Fira bieden witte huizen met blauwe koepels en adembenemende zonsondergangen. Naast het uitzicht is er ook veel te doen: bezoek archeologische opgravingen, maak een boottocht naar de vulkaan of ga wijnproeven bij lokale wijngaarden. Het eiland is levendig maar behoudt een ontspannen sfeer, zeker buiten het hoogseizoen.",
+      "activities": [
+        {
+          "title": "Boottocht naar vulkaan en warmwaterbronnen",
+          "description": "Dagtocht per boot om de vulkaan te bezoeken en te zwemmen in natuurlijke warmwaterbronnen.",
+          "price": "40-60 euro"
+        },
+        {
+          "title": "Wijnproeverij",
+          "description": "Proef lokale wijnen bij een van de wijngaarden met uitleg over de unieke teelt.",
+          "price": "20-35 euro"
+        },
+        {
+          "title": "Wandeling Oia-Fira",
+          "description": "Loop over het pad langs de rand van de caldera, inclusief prachtige uitzichtpunten.",
+          "price": "Gratis"
+        }
+      ],
+      "tip": "Plan een wandeling langs de rand van de caldera om verschillende uitzichtpunten te bezoeken en de vulkaan goed te ervaren."
+    },
+    {
+      "id": "kreta-4",
+      "number": 4,
+      "name": "Kreta",
+      "area": "Kreta",
+      "coords": [
+        35.3084952,
+        24.4633423
+      ],
+      "dayLabel": "Dag 13-18",
+      "nights": 6,
+      "image": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-4.webp",
+      "imageAlt": "Paleis van Knossos op Kreta",
+      "description": "Kreta is het grootste Griekse eiland en kent een rijke geschiedenis. Bezoek het paleis van Knossos, één van de belangrijkste archeologische vindplaatsen van Europa. Het eiland heeft bovendien een gevarieerd landschap met bergen, stranden en pittoreske dorpjes. De hoofdstad Heraklion is een bruisende stad met musea en markten, terwijl de zuidkust rustiger is en geschikt voor natuurwandeling of stranddagen. Kreta is geliefd om haar keuken, met volop verse producten en traditionele gerechten die je in tavernes kunt proeven.",
+      "activities": [
+        {
+          "title": "Bezoek paleis van Knossos",
+          "description": "Rondleiding of bezoek aan de Minoïsche archeologische site en museum.",
+          "price": "15-25 euro"
+        },
+        {
+          "title": "Wandeling Samariakloof",
+          "description": "Natuurlijke kloofwandeling met indrukwekkende uitzichten en flora.",
+          "price": "Gratis"
+        },
+        {
+          "title": "Bezoek Heraklion markt",
+          "description": "Ontdek lokale producten en eet ter plekke in traditionele tavernes.",
+          "price": "Gratis toegang, eten vanaf 10 euro"
+        }
+      ],
+      "tip": "Maak een dagtocht naar de Samariakloof voor een bijzondere natuurervaring en wandeltocht."
+    },
+    {
+      "id": "peloponnesos-5",
+      "number": 5,
+      "name": "Peloponnesos",
+      "area": "Peloponnesos",
+      "coords": [
+        37.363372,
+        22.2394984
+      ],
+      "dayLabel": "Dag 19-21",
+      "nights": 3,
+      "image": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-5.webp",
+      "imageAlt": "Griekse oude ruïnes in Peloponnesos",
+      "description": "Peloponnesos is een veelzijdig schiereiland met een rijk verleden en een ruig landschap. Je vindt er eeuwenoude ruïnes als Mycene en Epidaurus, maar ook natuurschoon zoals bergdorpjes, stranden en olijfboomgaarden. Het is minder toeristisch dan de Cycladen en ideaal om Griekenland vanuit een andere invalshoek te ontdekken. Het binnenland nodigt uit tot wandelingen en het proeven van regionale producten. Afsluiten in een rustig kustplaatsje is een goede manier om de reis te laten bezinken.",
+      "activities": [
+        {
+          "title": "Bezoek oude ruïnes van Mycene",
+          "description": "Verken de archeologische site van deze eeuwenoude stad, inclusief de Leeuwenpoort.",
+          "price": "10-15 euro"
+        },
+        {
+          "title": "Theater van Epidaurus",
+          "description": "Bezoek het klassieke theater dat bekend staat om zijn akoestiek.",
+          "price": "8-12 euro"
+        },
+        {
+          "title": "Wandeling in bergdorpen",
+          "description": "Ontdek traditionele dorpjes en het natuurschoon van het binnenland.",
+          "price": "Gratis"
+        }
+      ],
+      "tip": "Bezoek een lokale olijfpers of wijnboer voor een rondleiding en proeverij om de cultuur van het schiereiland te leren kennen."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-1.webp",
+      "alt": "Akropolis in Athene bij zonsondergang",
+      "caption": "Athene — Attica"
+    },
+    {
+      "src": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-2.webp",
+      "alt": "Strand bij Naxos met helder water",
+      "caption": "Naxos — Cycladen"
+    },
+    {
+      "src": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-3.webp",
+      "alt": "Uitzicht op caldera Santorini bij zonsondergang",
+      "caption": "Santorini — Cycladen"
+    },
+    {
+      "src": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-4.webp",
+      "alt": "Paleis van Knossos op Kreta",
+      "caption": "Kreta — Kreta"
+    },
+    {
+      "src": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-5.webp",
+      "alt": "Griekse oude ruïnes in Peloponnesos",
+      "caption": "Peloponnesos — Peloponnesos"
+    }
+  ],
+  "practical": [
+    {
+      "label": "Vervoer",
+      "value": "Binnenlandse vluchten en ferries tussen eilanden, lokaal openbaar vervoer en huurauto’s op grotere eilanden."
+    },
+    {
+      "label": "Verblijf",
+      "value": "Van eenvoudige pensions en appartementen tot middenklasse hotels, rekening houden met 30-70 euro per nacht."
+    },
+    {
+      "label": "Budget",
+      "value": "Voor drie weken inclusief vervoer, verblijf, eten en activiteiten ongeveer 1500-2500 euro."
+    },
+    {
+      "label": "Beste reistijd",
+      "value": "Mei tot oktober voor warm weer en veel zon, buiten hoogseizoen rustiger."
+    },
+    {
+      "label": "Geld en internet",
+      "value": "Euro is de munteenheid, vrijwel overal is wifi beschikbaar en pinnen kan op de meeste plaatsen."
+    }
+  ],
+  "packing": [
+    "Lichte zomerkleding",
+    "Wandelschoenen of stevige sneakers",
+    "Zwemkleding",
+    "Zonnehoed of pet",
+    "Zonnebrandcrème",
+    "Reisstekker (Type C/F)",
+    "Zonnebril",
+    "Lichte rugzak voor dagtochten",
+    "Camera of smartphone voor foto’s"
+  ],
+  "closingNote": "Deze 21-daagse route door Griekenland biedt een goede balans tussen cultuur, natuur en ontspanning. Met voldoende tijd op elk eiland en in het binnenland van Peloponnesos is het mogelijk om het land op een prettige en afwisselende manier te ervaren. De combinatie van historische plekken en fraaie natuurlijke landschappen maakt de reis interessant voor verschillende reizigers. Zorg voor comfortabele schoenen en een open houding om de Griekse gastvrijheid te ontdekken.",
+  "continent": "europa",
+  "author": "Redactie",
+  "generated": true,
+  "createdAt": "2026-11-29",
+  "topicKey": "griekenland:reisroute:3-weken",
+  "imageCredit": {
+    "name": "sabinevanerp",
+    "url": "https://pixabay.com/photos/bicycles-cyclists-cycling-sports-5661632/",
+    "source": "Pixabay"
+  }
+}

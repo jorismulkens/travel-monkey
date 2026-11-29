@@ -518,5 +518,70 @@
     "type": "route",
     "thumbnail": "/images/posts/21-dagen-door-marokko-woestijn-en-stad-cover.webp",
     "excerpt": "Ontdek in 3 weken de afwisselende landschappen van Marokko, van het bruisende Marrakech tot de rust van de Rifbergen. Bezoek historische steden, het indrukwekkende Atlasgebergte, de Sahara en de blauwe stad Chefchaouen."
+  },
+  {
+    "id": "14-dagen-van-andes-tot-fjorden-route",
+    "name": "Santiago",
+    "country": "Chili",
+    "coords": [
+      -33.4376995,
+      -70.6510671
+    ],
+    "slug": "14-dagen-van-andes-tot-fjorden",
+    "type": "route",
+    "thumbnail": "/images/posts/14-dagen-van-andes-tot-fjorden-cover.webp",
+    "excerpt": "Een veelzijdige reis langs bruisende steden, kleurrijke kustplaatsen, het droge noorden, Patagonische natuur en mysterieus eilandleven."
+  },
+  {
+    "id": "21-dagen-eilandhoppen-en-cultuur-in-griekenland-route",
+    "name": "Athene",
+    "country": "Griekenland",
+    "coords": [
+      37.9755648,
+      23.7348324
+    ],
+    "slug": "21-dagen-eilandhoppen-en-cultuur-in-griekenland",
+    "type": "route",
+    "thumbnail": "/images/posts/21-dagen-eilandhoppen-en-cultuur-in-griekenland-cover.webp",
+    "excerpt": "Een 21-daagse reis door Griekenland langs historische steden en idyllische eilanden, met een goede mix van cultuur, natuur en ontspanning. Van Athene tot Peloponnesos, ontdek het rijke erfgoed en de prachtige zee."
+  },
+  {
+    "id": "7-dagen-diverse-highlights-in-vietnam-route",
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "coords": [
+      21.0283334,
+      105.854041
+    ],
+    "slug": "7-dagen-diverse-highlights-in-vietnam",
+    "type": "route",
+    "thumbnail": "/images/posts/7-dagen-diverse-highlights-in-vietnam-cover.webp",
+    "excerpt": "Een compacte reis door Vietnam, van de historische stad Hanoi en het natuurschoon van Ha Long Bay en Ninh Binh, via het charmante Hoi An, tot de levendige metropool Ho Chi Minhstad."
+  },
+  {
+    "id": "14-dagen-actieve-natuur-en-strandervaringen-route",
+    "name": "San José",
+    "country": "Costa Rica",
+    "coords": [
+      9.9327373,
+      -84.0796683
+    ],
+    "slug": "14-dagen-actieve-natuur-en-strandervaringen",
+    "type": "route",
+    "thumbnail": "/images/posts/14-dagen-actieve-natuur-en-strandervaringen-cover.webp",
+    "excerpt": "Deze reisroute neemt je mee langs de veelzijdige natuur en stranden van Costa Rica. Van de hoofdstad San José via het vulkaangebied rond La Fortuna, de nevelwouden van Monteverde, het park van Manuel Antonio tot aan de stranden van Tamarindo. Een combinatie van avontuur, natuur en ontspanning."
+  },
+  {
+    "id": "7-dagen-woestijn-wild-en-kust-route",
+    "name": "Windhoek",
+    "country": "Namibië",
+    "coords": [
+      -22.5335601,
+      17.0454775
+    ],
+    "slug": "7-dagen-woestijn-wild-en-kust",
+    "type": "route",
+    "thumbnail": "/images/posts/7-dagen-woestijn-wild-en-kust-cover.webp",
+    "excerpt": "Deze route neemt je mee langs de belangrijkste hoogtepunten van Namibië, van de hoofdstad naar de adembenemende woestijnlandschappen, de Atlantische kust en indrukwekkende wildparken. Een goede mix van natuur, cultuur en avontuur."
   }
 ]
