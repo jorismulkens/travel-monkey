@@ -1,0 +1,269 @@
+{
+  "slug": "3-weken-woestijn-nijl-en-rode-zee",
+  "title": "3 weken woestijn, Nijl en Rode Zee",
+  "kicker": "Complete reis langs cultuur en natuur",
+  "country": "Egypte",
+  "region": "Afrika",
+  "durationDays": 21,
+  "durationLabel": "3 weken",
+  "travelStyle": "Cultureel en avontuurlijk",
+  "budget": "Middenklasse",
+  "budgetNote": "Dagelijks budget van 30-50 euro is realistisch, afhankelijk van keuzes in vervoer en verblijf.",
+  "bestTime": "Oktober tot april",
+  "startPoint": "Caïro",
+  "endPoint": "Hurghada",
+  "coverImage": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-cover.webp",
+  "coverAlt": "Een uitgebreide route door Egypte die cultuur, woestijn en strand combineert. Begin in bruisend Caïro, bewonder de tempels van Luxor en Aswan, ontdek de oase van Siwa en sluit af aan de Rode Zee in Hurghada.",
+  "excerpt": "Een uitgebreide route door Egypte die cultuur, woestijn en strand combineert. Begin in bruisend Caïro, bewonder de tempels van Luxor en Aswan, ontdek de oase van Siwa en sluit af aan de Rode Zee in Hurghada.",
+  "introHeading": "Van piramides tot Rode Zee",
+  "intro": [
+    "Egypte heeft veel meer te bieden dan alleen de beroemde piramides. Deze route neemt je mee langs de belangrijkste culturele bezienswaardigheden, indrukwekkende woestijnlandschappen en ontspannen stranden.",
+    "Begin met de levendige stad Caïro, waar oud en nieuw samenkomen. Vervolgens reist je langs de oevers van de Nijl naar Luxor en Aswan, vol tempels en geschiedenis.",
+    "Daarna wacht de woestijn van Siwa, een echte verandering van omgeving met zijn unieke cultuur en natuur. Tot slot sluit je de reis af aan de Rode Zee, waar je kunt ontspannen en snorkelen."
+  ],
+  "highlights": [
+    "Piramides van Gizeh en het Egyptisch Museum in Caïro",
+    "Vallei der Koningen en Karnak-tempel in Luxor",
+    "Nijlcruise tussen Luxor en Aswan",
+    "Oase van Siwa met zoutmeren en woestijnlandschap",
+    "Stranden en duiken aan de Rode Zee bij Hurghada"
+  ],
+  "stops": [
+    {
+      "id": "cairo-1",
+      "number": 1,
+      "name": "Caïro",
+      "area": "Nijldelta",
+      "coords": [
+        30.0443879,
+        31.2357257
+      ],
+      "dayLabel": "Dag 1-4",
+      "nights": 4,
+      "image": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-1.webp",
+      "imageAlt": "Piramides van Gizeh bij zonsondergang",
+      "description": "Caïro is een bruisende metropool waar oude geschiedenis en modern leven samenkomen. Bezoek de piramides van Gizeh en de Sfinx, vlak buiten de stad. In het Egyptisch Museum vind je een van de grootste collecties faraonische kunst ter wereld. Wandel door de levendige bazaars van Khan el-Khalili voor lokale sfeer en souvenirs. Caïro biedt een energieke start van de reis met volop cultuur en geschiedenis.",
+      "activities": [
+        {
+          "title": "Bezoek Piramides van Gizeh",
+          "description": "Verken de piramides en de Sfinx, met entree en gids mogelijk.",
+          "price": "15-25 euro"
+        },
+        {
+          "title": "Rondleiding Egyptisch Museum",
+          "description": "Bekijk faraonische schatten en mummies in het museum.",
+          "price": "10-20 euro"
+        },
+        {
+          "title": "Shoppen in Khan el-Khalili",
+          "description": "Ontdek de bazaar en koop lokale producten en souvenirs.",
+          "price": "gratis, kosten voor aankopen"
+        }
+      ],
+      "tip": "Vermijd de heetste uren voor buitenactiviteiten en neem water mee bij het bezoeken van de piramides."
+    },
+    {
+      "id": "luxor-2",
+      "number": 2,
+      "name": "Luxor",
+      "area": "Oostelijke Nijloever",
+      "coords": [
+        25.702096,
+        32.647186
+      ],
+      "dayLabel": "Dag 5-9",
+      "nights": 5,
+      "image": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-2.webp",
+      "imageAlt": "Karnak-tempel bij zonsopgang",
+      "description": "Luxor wordt vaak omschreven als het grootste openluchtmuseum ter wereld. De stad ligt aan de Nijl en is rijk aan tempels en monumenten uit het oude Egypte. Bezoek de indrukwekkende Karnak-tempel en de Luxor-tempel in de stad. Aan de westkant van de Nijl liggen de Vallei der Koningen en de Vallei der Koninginnen, waar farao's en hun families begraven zijn. Luxor biedt een diepere blik op het oude Egypte en de religieuze architectuur.",
+      "activities": [
+        {
+          "title": "Bezoek Karnak-tempelcomplex",
+          "description": "Wandel door het grootste tempelcomplex van Egypte.",
+          "price": "15-25 euro"
+        },
+        {
+          "title": "Excursie Vallei der Koningen",
+          "description": "Verken tombes van farao's met entree en gids.",
+          "price": "20-30 euro"
+        },
+        {
+          "title": "Felucavaren op de Nijl",
+          "description": "Maak een ontspannen tocht op een traditionele zeilboot.",
+          "price": "10-20 euro"
+        }
+      ],
+      "tip": "Plan een vroege ochtend voor de Vallei der Koningen om de drukte en hitte te vermijden."
+    },
+    {
+      "id": "aswan-3",
+      "number": 3,
+      "name": "Aswan",
+      "area": "Zuid-Egypte",
+      "coords": [
+        24.091071,
+        32.897306
+      ],
+      "dayLabel": "Dag 10-13",
+      "nights": 4,
+      "image": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-3.webp",
+      "imageAlt": "Tempel van Philae bij zonsondergang",
+      "description": "Aswan ligt verder stroomafwaarts aan de Nijl en staat bekend om zijn rustige sfeer en prachtige natuur. Het is de toegangspoort tot de tempel van Philae, gewijd aan de godin Isis, die op een eiland midden in de Nijl ligt. Maak een boottocht naar de botanische tuinen op Elephantine-eiland of bezoek de grote Aswandam. Aswan is ook een startpunt voor meerdaagse Nijlcruises tussen Aswan en Luxor. De stad biedt een rustiger contrast met het drukke Luxor.",
+      "activities": [
+        {
+          "title": "Boottocht naar Philae-tempel",
+          "description": "Bezoek het eiland en tempelcomplex met gids.",
+          "price": "15-25 euro"
+        },
+        {
+          "title": "Bezoek botanische tuinen Elephantine-eiland",
+          "description": "Verken flora en ruïnes op het eiland in de Nijl.",
+          "price": "5-10 euro"
+        },
+        {
+          "title": "Nijlcruise Aswan-Luxor (deel)",
+          "description": "Optionele cruise met excursies langs de Nijl.",
+          "price": "50-100 euro per dag"
+        }
+      ],
+      "tip": "Probeer een avondwandeling langs de Nijl voor een mooie sfeer zonder de hitte."
+    },
+    {
+      "id": "siwa-4",
+      "number": 4,
+      "name": "Siwa",
+      "area": "Westelijke Woestijn",
+      "coords": [
+        29.2034664,
+        25.5192273
+      ],
+      "dayLabel": "Dag 14-18",
+      "nights": 5,
+      "image": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-4.webp",
+      "imageAlt": "Oase en woestijnlandschap Siwa",
+      "description": "Siwa is een oase in de westelijke woestijn van Egypte, bekend om zijn natuurlijke bronnen en unieke Berbercultuur. Het is een plek waar woestijnlandschap en groen elkaar ontmoeten. Bezoek het fort Ksar en de tempel van de orakel van Amon. Geniet van de zoutmeren en de vrijheid van de uitgestrekte woestijn. Siwa is een plek om te ontspannen, wandelen en de lokale tradities te ontdekken. Het voelt als een echte ontsnapping uit de drukte.",
+      "activities": [
+        {
+          "title": "Bezoek Fort Ksar en tempel van Amon",
+          "description": "Leer over de geschiedenis en cultuur van Siwa.",
+          "price": "5-10 euro"
+        },
+        {
+          "title": "Wandeling naar zoutmeren",
+          "description": "Ontdek de natuurlijke zoutvlakten rond Siwa.",
+          "price": "gratis"
+        },
+        {
+          "title": "Woestijntour per 4x4",
+          "description": "Verken het woestijnlandschap en afgelegen plekken.",
+          "price": "30-50 euro"
+        }
+      ],
+      "tip": "Huur een 4x4 of sluit aan bij een georganiseerde woestijntour om de omgeving te verkennen."
+    },
+    {
+      "id": "hurghada-5",
+      "number": 5,
+      "name": "Hurghada",
+      "area": "Rode Zee kust",
+      "coords": [
+        27.222556,
+        33.8307062
+      ],
+      "dayLabel": "Dag 19-21",
+      "nights": 3,
+      "image": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-5.webp",
+      "imageAlt": "Strand en zee bij Hurghada",
+      "description": "Hurghada is een populaire badplaats aan de Rode Zee, ideaal om de reis ontspannen af te sluiten. De stad heeft mooie stranden, goede snorkel- en duikmogelijkheden en een levendige boulevard met restaurants en cafés. Hier kan je genieten van de zee en de onderwaterwereld, met kleurrijke koraalriffen en veel vissen. Hurghada biedt een contrast met de woestijn en cultuur door het ontspannen en actieve kustleven.",
+      "activities": [
+        {
+          "title": "Snorkelen of duiken bij koraalriffen",
+          "description": "Ontdek de onderwaterwereld van de Rode Zee.",
+          "price": "20-40 euro"
+        },
+        {
+          "title": "Stranddag en ontspanning",
+          "description": "Geniet van zon en zee op een van de stranden.",
+          "price": "gratis tot 10 euro voor strandfaciliteiten"
+        },
+        {
+          "title": "Bezoek lokale markt en boulevard",
+          "description": "Ervaar de sfeer en probeer lokale gerechten.",
+          "price": "gratis, kosten voor aankopen"
+        }
+      ],
+      "tip": "Probeer een snorkelexcursie naar nabijgelegen riffen voor een onvergetelijke ervaring onder water."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-1.webp",
+      "alt": "Piramides van Gizeh bij zonsondergang",
+      "caption": "Caïro — Nijldelta"
+    },
+    {
+      "src": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-2.webp",
+      "alt": "Karnak-tempel bij zonsopgang",
+      "caption": "Luxor — Oostelijke Nijloever"
+    },
+    {
+      "src": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-3.webp",
+      "alt": "Tempel van Philae bij zonsondergang",
+      "caption": "Aswan — Zuid-Egypte"
+    },
+    {
+      "src": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-4.webp",
+      "alt": "Oase en woestijnlandschap Siwa",
+      "caption": "Siwa — Westelijke Woestijn"
+    },
+    {
+      "src": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-5.webp",
+      "alt": "Strand en zee bij Hurghada",
+      "caption": "Hurghada — Rode Zee kust"
+    }
+  ],
+  "practical": [
+    {
+      "label": "Vervoer",
+      "value": "Binnenlandse vluchten en treinen tussen steden kosten ongeveer 30-60 euro per traject. Lokale taxi's en bussen zijn goedkoop, 1-5 euro per rit."
+    },
+    {
+      "label": "Verblijf",
+      "value": "Hotels en pensions variëren van 15 tot 50 euro per nacht, afhankelijk van comfort en locatie."
+    },
+    {
+      "label": "Budget",
+      "value": "Dagelijks 30-50 euro voor eten, entreegelden en vervoer is realistisch."
+    },
+    {
+      "label": "Beste reistijd",
+      "value": "Oktober tot april zijn de koelere maanden, geschikt voor alle activiteiten."
+    },
+    {
+      "label": "Geld en internet",
+      "value": "Contant geld is handig op veel plekken; wifi is meestal beschikbaar in hotels en cafés."
+    }
+  ],
+  "packing": [
+    "Lichte katoenen kleding",
+    "Zonnehoed of pet",
+    "Zonnebrandcrème met hoge factor",
+    "Comfortabele wandelschoenen",
+    "Zwempak en strandhanddoek",
+    "Reisstekker voor stopcontacten",
+    "Lichte sjaal of shawl voor tempelbezoek",
+    "Fotocamera of smartphone",
+    "Herbruikbare waterfles"
+  ],
+  "closingNote": "Deze route laat de veelzijdigheid van Egypte zien, met een goede balans tussen cultuur, natuur en ontspanning. Er is ruimte om te ontdekken, maar ook om tot rust te komen. Zo ontstaat een gevarieerde en complete reiservaring die nog lang blijft hangen.",
+  "continent": "afrika",
+  "author": "Redactie",
+  "generated": true,
+  "createdAt": "2026-11-30",
+  "topicKey": "egypte:reisroute:3-weken",
+  "imageCredit": {
+    "name": "sabinevanerp",
+    "url": "https://pixabay.com/photos/bicycles-cyclists-cycling-sports-5661632/",
+    "source": "Pixabay"
+  }
+}

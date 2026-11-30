@@ -1,0 +1,269 @@
+{
+  "slug": "3-weken-langs-stranden-en-vissersdorpjes",
+  "title": "3 weken langs stranden en vissersdorpjes",
+  "kicker": "Ontdek Uruguay aan zee",
+  "country": "Uruguay",
+  "region": "Zuid-Amerika",
+  "durationDays": 21,
+  "durationLabel": "3 weken",
+  "travelStyle": "natuur en cultuur",
+  "budget": "€€",
+  "budgetNote": "Prijzen kunnen variëren afhankelijk van seizoen en accommodatie, maar reken op gemiddeld 20-50 euro per dag voor eten en vervoer.",
+  "bestTime": "november tot maart voor warm weer en zon",
+  "startPoint": "Montevideo",
+  "endPoint": "Punta del Diablo",
+  "coverImage": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-cover.webp",
+  "coverAlt": "Een ontspannen route langs Uruguay’s kust, met bruisende steden, rustige stranden en charmante vissersdorpjes. Van de hoofdstad Montevideo naar het laidback Punta del Diablo, via sfeervolle badplaatsen en unieke natuurgebieden.",
+  "excerpt": "Een ontspannen route langs Uruguay’s kust, met bruisende steden, rustige stranden en charmante vissersdorpjes. Van de hoofdstad Montevideo naar het laidback Punta del Diablo, via sfeervolle badplaatsen en unieke natuurgebieden.",
+  "introHeading": "Van stad naar zee",
+  "intro": [
+    "Deze reisroute neemt je mee langs enkele van de meest diverse plekken aan de kust van Uruguay. Van de levendige hoofdstad Montevideo met haar rijke cultuur en strandpromenade tot het mondaine Punta del Este.",
+    "Na het stadsleven wacht het rustige en historische Colonia del Sacramento, waar je kunt dwalen door oude straatjes vol charme. Vervolgens leidt de route naar het bijzondere en afgelegen Cabo Polonio, waar de natuur en zeeleeuwen centraal staan.",
+    "De reis sluit af in Punta del Diablo, een authentiek vissersdorp met een relaxte sfeer en prachtige stranden. Zo biedt deze route een goede mix van cultuur, natuur en ontspanning aan zee."
+  ],
+  "highlights": [
+    "Strandwandelingen langs Uruguay’s uitgestrekte kust",
+    "Historische koloniale straatjes in Colonia del Sacramento",
+    "Varen over de Rio de la Plata in Montevideo",
+    "Rondwandelen tussen zeeleeuwen in Cabo Polonio",
+    "Authentieke visserssfeer in Punta del Diablo"
+  ],
+  "stops": [
+    {
+      "id": "montevideo-1",
+      "number": 1,
+      "name": "Montevideo",
+      "area": "Departement Montevideo",
+      "coords": [
+        -34.9058916,
+        -56.1913095
+      ],
+      "dayLabel": "Dag 1-5",
+      "nights": 5,
+      "image": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-1.webp",
+      "imageAlt": "Zicht op de Rambla en de haven van Montevideo",
+      "description": "Montevideo is de hoofdstad van Uruguay en ligt aan de rivier de Rio de la Plata. De stad combineert cultuur met kust en natuur. Wandel langs de lange Rambla, een promenade langs het water, waar locals ontspannen en sporten. Het historische centrum, Ciudad Vieja, biedt koloniale architectuur, pleinen en markten. De stad heeft een ontspannen sfeer en is ideaal om op het gemak te verkennen. Daarnaast zijn er talrijke cafés en restaurants waar je de lokale keuken kunt proeven.",
+      "activities": [
+        {
+          "title": "Wandeling Ciudad Vieja",
+          "description": "Verken het historische centrum met oude gebouwen en levendige pleinen.",
+          "price": "gratis"
+        },
+        {
+          "title": "Bezoek Mercado del Puerto",
+          "description": "Proef traditionele gerechten in deze populaire markthal.",
+          "price": "10-20 euro"
+        },
+        {
+          "title": "Fiets langs de Rambla",
+          "description": "Huur een fiets en rijd langs de kustlijn van Montevideo.",
+          "price": "5-15 euro"
+        }
+      ],
+      "tip": "Fiets huren om de Rambla en het stadspark te verkennen is een aanrader voor een actieve kennismaking."
+    },
+    {
+      "id": "punta-del-este-2",
+      "number": 2,
+      "name": "Punta del Este",
+      "area": "Departement Maldonado",
+      "coords": [
+        -34.9632342,
+        -54.9439981
+      ],
+      "dayLabel": "Dag 6-9",
+      "nights": 4,
+      "image": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-2.webp",
+      "imageAlt": "Strand en kustlijn van Punta del Este",
+      "description": "Punta del Este is een populaire badplaats met brede zandstranden en een levendig uitgaansleven. Bezoekers komen hier voor zon, zee en luxe, maar ook voor kunst en natuur. Het bekende kunstwerk La Mano steekt uit het zand en is een geliefde fotoplek. Naast zonnen kun je een boottocht maken langs de kust of het nabijgelegen natuurgebied verkennen. Buiten het hoogseizoen is er rustiger, ideaal om de omgeving ontspannen te ontdekken.",
+      "activities": [
+        {
+          "title": "Bezoek La Mano",
+          "description": "Maak foto's bij het iconische handbeeld in het zand.",
+          "price": "gratis"
+        },
+        {
+          "title": "Boottocht langs de kust",
+          "description": "Bekijk de kust vanaf het water en spot zeevogels en zeehonden.",
+          "price": "20-35 euro"
+        },
+        {
+          "title": "Stranddag Playa Mansa",
+          "description": "Ontspan op het rustige strand met kalm water.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Bezoek het strand vroeg in de ochtend of tegen zonsondergang om de drukte te vermijden."
+    },
+    {
+      "id": "colonia-del-sacramento-3",
+      "number": 3,
+      "name": "Colonia del Sacramento",
+      "area": "Departement Colonia",
+      "coords": [
+        -34.4698592,
+        -57.8433679
+      ],
+      "dayLabel": "Dag 10-14",
+      "nights": 5,
+      "image": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-3.webp",
+      "imageAlt": "Koloniale straatjes in Colonia del Sacramento",
+      "description": "Colonia del Sacramento is een stadje aan de Rio de la Plata en staat bekend om zijn goed bewaarde koloniale centrum dat op de Werelderfgoedlijst staat. De geplaveide straatjes, oude huizen en charmante pleinen maken het een fijne plek om te wandelen en cultuur te proeven. Bezoek het lichtbaken voor een panoramisch uitzicht en geniet van de rustige sfeer. De stad is compact en nodigt uit om er meerdere dagen te verblijven en te ontspannen.",
+      "activities": [
+        {
+          "title": "Wandeling door de historische wijk",
+          "description": "Ontdek de charmante straatjes en pleinen rondom Plaza Mayor.",
+          "price": "gratis"
+        },
+        {
+          "title": "Bezoek Museo Portugués",
+          "description": "Leer over de Portugese geschiedenis van de stad.",
+          "price": "5-10 euro"
+        },
+        {
+          "title": "Fietstocht langs de kust",
+          "description": "Huur een fiets en verken de rustige omgeving langs het water.",
+          "price": "10-20 euro"
+        }
+      ],
+      "tip": "Huur een fiets of golfkarretje om de omgeving rondom Colonia te verkennen."
+    },
+    {
+      "id": "cabo-polonio-4",
+      "number": 4,
+      "name": "Cabo Polonio",
+      "area": "Departement Rocha",
+      "coords": [
+        -34.4028524,
+        -53.7825007
+      ],
+      "dayLabel": "Dag 15-18",
+      "nights": 4,
+      "image": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-4.webp",
+      "imageAlt": "Zandduinen en zee bij Cabo Polonio",
+      "description": "Cabo Polonio is een afgelegen natuurgebied aan de oostkust van Uruguay, met geen verharde wegen en beperkte voorzieningen. Het dorp is alleen bereikbaar per speciale 4x4 truck of te voet, wat bijdraagt aan de ongerepte sfeer. Het staat bekend om zijn uitgestrekte zandduinen, ruige stranden en een grote kolonie zeeleeuwen. Elektriciteit en internet zijn beperkt, waardoor het een plek is om echt te ontspannen en te genieten van de natuur en de sterrenhemel.",
+      "activities": [
+        {
+          "title": "Wandeling langs de zandduinen",
+          "description": "Verken de duinen en geniet van het uitzicht over de oceaan.",
+          "price": "gratis"
+        },
+        {
+          "title": "Bezoek zeeleeuwenkolonie",
+          "description": "Bekijk de zeeleeuwen vanaf het strand op veilige afstand.",
+          "price": "gratis"
+        },
+        {
+          "title": "Sterren kijken",
+          "description": "Geniet van de heldere nachtelijke hemel zonder lichtvervuiling.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Neem contant geld mee, want er is geen pinautomaat in het dorp."
+    },
+    {
+      "id": "punta-del-diablo-5",
+      "number": 5,
+      "name": "Punta del Diablo",
+      "area": "Departement Rocha",
+      "coords": [
+        -34.0449102,
+        -53.5398091
+      ],
+      "dayLabel": "Dag 19-21",
+      "nights": 3,
+      "image": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-5.webp",
+      "imageAlt": "Strand en vissersboten in Punta del Diablo",
+      "description": "Punta del Diablo is een authentiek vissersdorpje aan de oostkust, populair onder reizigers die de relaxte sfeer en mooie stranden waarderen. Het dorp heeft kleurrijke huizen, kleine cafés en een ongedwongen vibe. Naast zonnen en zwemmen is surfen hier populair. In de omgeving liggen wandelroutes, bijvoorbeeld naar het Nationaal Park Santa Teresa. Het is de perfecte plek om de reis rustig af te sluiten en het Uruguayaanse kustleven te ervaren.",
+      "activities": [
+        {
+          "title": "Surfen of strandwandeling",
+          "description": "Huur een surfplank of wandel langs het strand en geniet van de natuur.",
+          "price": "10-25 euro voor surfplank huren"
+        },
+        {
+          "title": "Bezoek Nationaal Park Santa Teresa",
+          "description": "Maak een dagtocht naar het park met bossen en stranden.",
+          "price": "5-10 euro entree"
+        },
+        {
+          "title": "Lokale vismarkt bezoeken",
+          "description": "Ontdek de verse vangst en de visserssfeer.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Probeer verse zeevruchten in een lokaal restaurant en maak een wandeling naar Nationaal Park Santa Teresa."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-1.webp",
+      "alt": "Zicht op de Rambla en de haven van Montevideo",
+      "caption": "Montevideo — Departement Montevideo"
+    },
+    {
+      "src": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-2.webp",
+      "alt": "Strand en kustlijn van Punta del Este",
+      "caption": "Punta del Este — Departement Maldonado"
+    },
+    {
+      "src": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-3.webp",
+      "alt": "Koloniale straatjes in Colonia del Sacramento",
+      "caption": "Colonia del Sacramento — Departement Colonia"
+    },
+    {
+      "src": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-4.webp",
+      "alt": "Zandduinen en zee bij Cabo Polonio",
+      "caption": "Cabo Polonio — Departement Rocha"
+    },
+    {
+      "src": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-5.webp",
+      "alt": "Strand en vissersboten in Punta del Diablo",
+      "caption": "Punta del Diablo — Departement Rocha"
+    }
+  ],
+  "practical": [
+    {
+      "label": "Vervoer",
+      "value": "Bus en huurauto zijn gebruikelijk; bustickets tussen steden kosten 10-25 euro per rit."
+    },
+    {
+      "label": "Verblijf",
+      "value": "Accommodaties variëren van hostels tot guesthouses, ruwweg 20-60 euro per nacht."
+    },
+    {
+      "label": "Budget",
+      "value": "Dagelijkse kosten voor eten, vervoer en activiteiten liggen rond 20-50 euro."
+    },
+    {
+      "label": "Beste reistijd",
+      "value": "November tot maart voor aangenaam warm weer en zon."
+    },
+    {
+      "label": "Geld en internet",
+      "value": "Pinautomaten beschikbaar in steden; contant geld meenemen voor afgelegen gebieden. Wifi is meestal beschikbaar in steden."
+    }
+  ],
+  "packing": [
+    "Comfortabele wandelschoenen",
+    "Zwemkleding",
+    "Zonnebrandcrème",
+    "Hoed of pet",
+    "Lichte kleding en een trui voor koelere avonden",
+    "Rugzak voor dagtochten",
+    "Contant geld voor afgelegen gebieden",
+    "Waterfles",
+    "Camera"
+  ],
+  "closingNote": "Deze reis door Uruguay biedt een gevarieerde mix van stedelijke cultuur, geschiedenis, natuur en ontspanning aan de kust. De route is geschikt voor reizigers die een rustig tempo waarderen en authentieke plekken willen ontdekken. Zo ervaar je het land volop, van de hoofdstad tot afgelegen vissersdorpjes.",
+  "continent": "zuid-amerika",
+  "author": "Redactie",
+  "generated": true,
+  "createdAt": "2026-11-30",
+  "topicKey": "uruguay:reisroute:3-weken",
+  "imageCredit": {
+    "name": "3345557",
+    "url": "https://pixabay.com/photos/lighthouse-beach-coast-beacon-6982687/",
+    "source": "Pixabay"
+  }
+}

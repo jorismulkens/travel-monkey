@@ -1,0 +1,269 @@
+{
+  "slug": "7-dagen-stad-cultuur-en-eiland",
+  "title": "7 dagen: stad, cultuur en eiland",
+  "kicker": "Ontdek afwisselend Zuid-Korea",
+  "country": "Zuid-Korea",
+  "region": "Azië",
+  "durationDays": 7,
+  "durationLabel": "7 dagen",
+  "travelStyle": "Cultureel en avontuurlijk",
+  "budget": "Middenklasse",
+  "budgetNote": "Prijzen kunnen variëren afhankelijk van seizoen en accommodatiekeuze",
+  "bestTime": "April tot juni en september tot november",
+  "startPoint": "Seoul",
+  "endPoint": "Jeonju",
+  "coverImage": "/images/posts/7-dagen-stad-cultuur-en-eiland-cover.webp",
+  "coverAlt": "Een week vol Zuid-Koreaanse hoogtepunten, van bruisende steden tot rustgevende natuur en historische parels.",
+  "excerpt": "Een week vol Zuid-Koreaanse hoogtepunten, van bruisende steden tot rustgevende natuur en historische parels.",
+  "introHeading": "Van stad naar zee en historie",
+  "intro": [
+    "Zuid-Korea is een land waar traditie en moderne levendigheid hand in hand gaan. De hoofdstad Seoul combineert indrukwekkende paleizen met hippe wijken vol winkels en eetgelegenheden. Buiten de metropool wacht een divers landschap van kustgebieden, eilanden en historische steden die een diep inzicht geven in de rijke cultuur van het land.",
+    "Deze reisroute neemt je mee langs vijf verschillende plekken die elk hun eigen karakter hebben. Van de drukte en geschiedenis in Seoul tot het relaxte eilandleven op Jeju, gevolgd door het ontdekken van een van de oudste steden van het land, Gyeongju. Als afsluiter wacht het culinaire en culturele centrum Jeonju, waar traditionele Koreaanse specialiteiten volop te proeven zijn.",
+    "Met een week is het mogelijk om een mooie afwisseling te ervaren tussen natuur, cultuur en stadssfeer. Het gebruik van binnenlandse vluchten en treinen maakt de reis efficiënt, terwijl je op elke plek volop tijd hebt om de hoogtepunten te bekijken en ook de lokale sfeer te proeven."
+  ],
+  "highlights": [
+    "Bezoek het Gyeongbokgung-paleis in Seoul",
+    "Ervaar de levendige vismarkt van Busan",
+    "Ontspan op de stranden en natuur van Jeju",
+    "Ontdek historische tempels en graven in Gyeongju",
+    "Proef authentieke Koreaanse gerechten in Jeonju"
+  ],
+  "stops": [
+    {
+      "id": "seoul-1",
+      "number": 1,
+      "name": "Seoul",
+      "area": "Hoofdstad",
+      "coords": [
+        37.5666791,
+        126.9782914
+      ],
+      "dayLabel": "Dag 1-2",
+      "nights": 2,
+      "image": "/images/posts/7-dagen-stad-cultuur-en-eiland-1.webp",
+      "imageAlt": "Uitzicht op Gyeongbokgung-paleis in Seoul",
+      "description": "Seoul is het bruisende hart van Zuid-Korea, waar moderne wolkenkrabbers en traditionele paleizen naast elkaar bestaan. Het Gyeongbokgung-paleis geeft een indrukwekkend kijkje in de koninklijke geschiedenis, terwijl de omliggende wijken zoals Bukchon Hanok Village je meenemen naar het oude Korea. Myeongdong is de plek voor wie van winkelen en streetfood houdt, en ’s avonds biedt de N Seoul Tower een prachtig uitzicht over de stad waar duizenden lichtjes de skyline sieren. De mix van oud en nieuw zorgt ervoor dat Seoul zowel cultureel interessant als levendig is.",
+      "activities": [
+        {
+          "title": "Bezoek Gyeongbokgung-paleis",
+          "description": "Entree tot het grootste paleis van Seoul met wisseling van de wacht.",
+          "price": "5-10 euro"
+        },
+        {
+          "title": "Wandeling Bukchon Hanok Village",
+          "description": "Verken traditionele Koreaanse huizen en smalle straatjes.",
+          "price": "Gratis"
+        },
+        {
+          "title": "N Seoul Tower",
+          "description": "Bezoek de toren voor een panoramisch uitzicht over de stad.",
+          "price": "7-12 euro"
+        }
+      ],
+      "tip": "Koop een T-money card voor gemakkelijk reizen met metro en bus in Seoul."
+    },
+    {
+      "id": "busan-2",
+      "number": 2,
+      "name": "Busan",
+      "area": "Zuidoost-Kust",
+      "coords": [
+        35.1799528,
+        129.0752365
+      ],
+      "dayLabel": "Dag 3",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-stad-cultuur-en-eiland-2.webp",
+      "imageAlt": "Strand en vismarkt in Busan",
+      "description": "Busan is een stad waar kust en stadsleven samenkomen. De stad staat bekend om haar lange stranden zoals Haeundae, waar je kunt ontspannen en mensen kijken. De Jagalchi-vismarkt is een levendige plek waar verse zeevruchten rechtstreeks van de vissersschepen worden aangeboden. Verder is Gamcheon Culture Village een kleurrijke wijk waar kunst en cultuur elkaar ontmoeten in opvallende muurschilderingen en smalle straatjes. Busan biedt een prettige mix van ontspanning aan zee en stedelijke ontdekkingen.",
+      "activities": [
+        {
+          "title": "Jagalchi-vismarkt bezoek",
+          "description": "Verken de grootste vismarkt van Korea met verse zeevruchten.",
+          "price": "Gratis entree, kosten afhankelijk van eten"
+        },
+        {
+          "title": "Wandeling Gamcheon Culture Village",
+          "description": "Kleurrijke straatjes met kunst en uitzicht over de haven.",
+          "price": "Gratis"
+        },
+        {
+          "title": "Strand Haeundae",
+          "description": "Geniet van zon en zee op een van de bekendste stranden van Zuid-Korea.",
+          "price": "Gratis"
+        }
+      ],
+      "tip": "Probeer lokale specialiteiten zoals gegrilde makreel of vissoep op de vismarkt."
+    },
+    {
+      "id": "jeju-3",
+      "number": 3,
+      "name": "Jeju",
+      "area": "Jeju-eiland",
+      "coords": [
+        33.4887737,
+        126.4987083
+      ],
+      "dayLabel": "Dag 4-5",
+      "nights": 2,
+      "image": "/images/posts/7-dagen-stad-cultuur-en-eiland-3.webp",
+      "imageAlt": "Natuur en kustlijn op Jeju-eiland",
+      "description": "Jeju is een vulkanisch eiland met een gevarieerd landschap van bergen, lavatunnels, watervallen en stranden. Het biedt een rustige omgeving om even te ontsnappen aan de drukte van de stad. Hallasan, de hoogste berg van Zuid-Korea, geeft wandelaars de kans om te genieten van diverse wandelroutes en natuur. De Manjanggul-grot is een indrukwekkende ondergrondse lavatunnel die makkelijk toegankelijk is. Naast de natuur zijn er ook culturele bezienswaardigheden zoals het Jeju Folklore & Natural History Museum, waar je meer leert over het unieke karakter van het eiland.",
+      "activities": [
+        {
+          "title": "Wandeling Hallasan Nationaal Park",
+          "description": "Verken wandelroutes op de hoogste berg van Zuid-Korea met diverse moeilijkheidsgraden.",
+          "price": "Gratis entree"
+        },
+        {
+          "title": "Bezoek Manjanggul-lavagrot",
+          "description": "Bekijk indrukwekkende ondergrondse lavatunnels en natuurfenomenen.",
+          "price": "3-5 euro"
+        },
+        {
+          "title": "Ontspannen op Jeju-stranden",
+          "description": "Breng tijd door op rustige stranden met uitzicht op de oceaan.",
+          "price": "Gratis"
+        }
+      ],
+      "tip": "Huur een auto om het eiland op eigen tempo te verkennen, want openbaar vervoer is beperkt."
+    },
+    {
+      "id": "gyeongju-4",
+      "number": 4,
+      "name": "Gyeongju",
+      "area": "Oostelijke provincie",
+      "coords": [
+        35.8556705,
+        129.2248811
+      ],
+      "dayLabel": "Dag 6",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-stad-cultuur-en-eiland-4.webp",
+      "imageAlt": "Historische tempel in Gyeongju",
+      "description": "Gyeongju is een stad vol geschiedenis, vaak het ‘museum zonder muren’ genoemd. Het was vroeger de hoofdstad van het Silla-koninkrijk en heeft nog veel tempels, graven en kunstvoorwerpen uit die tijd. Het Bulguksa-tempelcomplex is een prachtig voorbeeld van boeddhistische architectuur en staat op de Werelderfgoedlijst van UNESCO. De nabijgelegen Seokguram-grot herbergt een indrukwekkend Boeddhabeeld in een serene omgeving. Daarnaast is het Tumuli Park met zijn koninklijke graven een bijzondere plek om rond te wandelen en de geschiedenis te voelen. Gyeongju is een plek waar cultuur en natuur elkaar ontmoeten.",
+      "activities": [
+        {
+          "title": "Bezoek Bulguksa-tempel",
+          "description": "Ontdek een van de mooiste boeddhistische tempels van Korea met rijke details en serene tuinen.",
+          "price": "3-6 euro"
+        },
+        {
+          "title": "Seokguram-grot",
+          "description": "Bezoek de grot met een groot Boeddhabeeld en mooie uitzichten.",
+          "price": "3-6 euro"
+        },
+        {
+          "title": "Fietstocht Tumuli Park",
+          "description": "Fiets langs oude koninklijke graven en geniet van de groene omgeving.",
+          "price": "Fietsverhuur 5-10 euro per dag"
+        }
+      ],
+      "tip": "Huur een fiets om makkelijk tussen de verschillende historische plekken te reizen."
+    },
+    {
+      "id": "jeonju-5",
+      "number": 5,
+      "name": "Jeonju",
+      "area": "Zuidwestelijke provincie",
+      "coords": [
+        35.8237631,
+        127.1472805
+      ],
+      "dayLabel": "Dag 7",
+      "nights": 1,
+      "image": "/images/posts/7-dagen-stad-cultuur-en-eiland-5.webp",
+      "imageAlt": "Hanok-wijk in Jeonju",
+      "description": "Jeonju is de culinaire hoofdstad van Zuid-Korea en beroemd om zijn authentieke gerechten, met bibimbap als meest bekende specialiteit. De stad heeft een goed bewaard gebleven hanok-wijk waar traditionele Koreaanse huizen en sfeervolle straatjes te vinden zijn. Wandel door deze wijk, bezoek kleine musea en geniet van de rust die er hangt. Ook de nachtmarkt is een aanrader, waar je verschillende Koreaanse streetfoodgerechten kunt proeven. Jeonju is de perfecte afsluiter van de reis, met cultuur, historie en gastronomie samen.",
+      "activities": [
+        {
+          "title": "Bibimbap proeven",
+          "description": "Geniet van het beroemde Koreaanse gerecht in authentieke restaurants.",
+          "price": "5-15 euro"
+        },
+        {
+          "title": "Bezoek Hanok Village",
+          "description": "Wandel door traditionele huizen en bezoek kleine musea in de wijk.",
+          "price": "Gratis toegang tot de wijk"
+        },
+        {
+          "title": "Nachtmarkt bezoek",
+          "description": "Proef diverse Koreaanse streetfood specialiteiten in een levendige sfeer.",
+          "price": "3-10 euro"
+        }
+      ],
+      "tip": "Probeer een maaltijd bibimbap in een lokaal restaurant en laat je verrassen door de smaken."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/posts/7-dagen-stad-cultuur-en-eiland-1.webp",
+      "alt": "Uitzicht op Gyeongbokgung-paleis in Seoul",
+      "caption": "Seoul — Hoofdstad"
+    },
+    {
+      "src": "/images/posts/7-dagen-stad-cultuur-en-eiland-2.webp",
+      "alt": "Strand en vismarkt in Busan",
+      "caption": "Busan — Zuidoost-Kust"
+    },
+    {
+      "src": "/images/posts/7-dagen-stad-cultuur-en-eiland-3.webp",
+      "alt": "Natuur en kustlijn op Jeju-eiland",
+      "caption": "Jeju — Jeju-eiland"
+    },
+    {
+      "src": "/images/posts/7-dagen-stad-cultuur-en-eiland-4.webp",
+      "alt": "Historische tempel in Gyeongju",
+      "caption": "Gyeongju — Oostelijke provincie"
+    },
+    {
+      "src": "/images/posts/7-dagen-stad-cultuur-en-eiland-5.webp",
+      "alt": "Hanok-wijk in Jeonju",
+      "caption": "Jeonju — Zuidwestelijke provincie"
+    }
+  ],
+  "practical": [
+    {
+      "label": "Vervoer",
+      "value": "Binnenlandse vluchten en hogesnelheidstreinen verbinden de belangrijkste steden; lokale metro en bussen zijn handig in stedelijke gebieden."
+    },
+    {
+      "label": "Verblijf",
+      "value": "Keuze uit guesthouses, middenklasse hotels en traditionele hanok-accommodaties; prijzen gemiddeld 30-100 euro per nacht."
+    },
+    {
+      "label": "Budget",
+      "value": "Dagelijkse kosten liggen tussen 40-70 euro, inclusief eten, vervoer en entrees."
+    },
+    {
+      "label": "Beste reistijd",
+      "value": "Lente (april-juni) en herfst (september-november) voor aangenaam weer en heldere lucht."
+    },
+    {
+      "label": "Geld en internet",
+      "value": "Contant geld en creditcards breed geaccepteerd; gratis wifi beschikbaar op veel plekken."
+    }
+  ],
+  "packing": [
+    "Comfortabele wandelschoenen",
+    "Lichtgewicht jas of windjack",
+    "Paspoort en reisdocumenten",
+    "Adapter voor stopcontacten (type C/F)",
+    "Zonnebrandcrème",
+    "Herbruikbare waterfles",
+    "Camera of smartphone met voldoende opslag",
+    "Warme laag voor koele avonden",
+    "Medicatie en persoonlijke verzorging"
+  ],
+  "closingNote": "Deze route laat de veelzijdigheid van Zuid-Korea zien binnen een week. Van moderne steden tot natuurlijke hoogtepunten en cultuurhistorische plekken. Met goede planning zijn de afstanden goed te overzien en blijft er voldoende tijd om de lokale sfeer op te snuiven. Vergeet niet te genieten van de Koreaanse keuken op verschillende plekken. Zo ontstaat een evenwichtige en complete reiservaring.",
+  "continent": "azie",
+  "author": "Redactie",
+  "generated": true,
+  "createdAt": "2026-11-30",
+  "topicKey": "south-korea:reisroute:1-week",
+  "imageCredit": {
+    "name": "Pexels",
+    "url": "https://pixabay.com/photos/bible-book-highlighter-pages-text-1867195/",
+    "source": "Pixabay"
+  }
+}

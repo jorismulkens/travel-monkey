@@ -583,5 +583,70 @@
     "type": "route",
     "thumbnail": "/images/posts/7-dagen-woestijn-wild-en-kust-cover.webp",
     "excerpt": "Deze route neemt je mee langs de belangrijkste hoogtepunten van Namibië, van de hoofdstad naar de adembenemende woestijnlandschappen, de Atlantische kust en indrukwekkende wildparken. Een goede mix van natuur, cultuur en avontuur."
+  },
+  {
+    "id": "7-dagen-stad-cultuur-en-eiland-route",
+    "name": "Seoul",
+    "country": "Zuid-Korea",
+    "coords": [
+      37.5666791,
+      126.9782914
+    ],
+    "slug": "7-dagen-stad-cultuur-en-eiland",
+    "type": "route",
+    "thumbnail": "/images/posts/7-dagen-stad-cultuur-en-eiland-cover.webp",
+    "excerpt": "Een week vol Zuid-Koreaanse hoogtepunten, van bruisende steden tot rustgevende natuur en historische parels."
+  },
+  {
+    "id": "3-weken-woestijn-nijl-en-rode-zee-route",
+    "name": "Caïro",
+    "country": "Egypte",
+    "coords": [
+      30.0443879,
+      31.2357257
+    ],
+    "slug": "3-weken-woestijn-nijl-en-rode-zee",
+    "type": "route",
+    "thumbnail": "/images/posts/3-weken-woestijn-nijl-en-rode-zee-cover.webp",
+    "excerpt": "Een uitgebreide route door Egypte die cultuur, woestijn en strand combineert. Begin in bruisend Caïro, bewonder de tempels van Luxor en Aswan, ontdek de oase van Siwa en sluit af aan de Rode Zee in Hurghada."
+  },
+  {
+    "id": "14-dagen-eilanden-ontdekken-en-ontspannen-route",
+    "name": "Rarotonga",
+    "country": "Cookeilanden",
+    "coords": [
+      -21.2368312,
+      -159.7774744
+    ],
+    "slug": "14-dagen-eilanden-ontdekken-en-ontspannen",
+    "type": "route",
+    "thumbnail": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-cover.webp",
+    "excerpt": "Een tweeweekse reis langs de belangrijkste eilanden van de Cookeilanden met afwisseling tussen cultuur, natuur en ontspannen stranden."
+  },
+  {
+    "id": "3-weken-natuur-en-cultuur-in-noorwegen-route",
+    "name": "Oslo",
+    "country": "Noorwegen",
+    "coords": [
+      59.9133301,
+      10.7389701
+    ],
+    "slug": "3-weken-natuur-en-cultuur-in-noorwegen",
+    "type": "route",
+    "thumbnail": "/images/posts/3-weken-natuur-en-cultuur-in-noorwegen-cover.webp",
+    "excerpt": "Deze route neemt je mee langs bruisende steden, indrukwekkende fjorden en het ruige noorden van Noorwegen. Een afwisseling van cultuur, natuur en onvergetelijke uitzichten."
+  },
+  {
+    "id": "3-weken-langs-stranden-en-vissersdorpjes-route",
+    "name": "Montevideo",
+    "country": "Uruguay",
+    "coords": [
+      -34.9058916,
+      -56.1913095
+    ],
+    "slug": "3-weken-langs-stranden-en-vissersdorpjes",
+    "type": "route",
+    "thumbnail": "/images/posts/3-weken-langs-stranden-en-vissersdorpjes-cover.webp",
+    "excerpt": "Een ontspannen route langs Uruguay’s kust, met bruisende steden, rustige stranden en charmante vissersdorpjes. Van de hoofdstad Montevideo naar het laidback Punta del Diablo, via sfeervolle badplaatsen en unieke natuurgebieden."
   }
 ]

@@ -1,0 +1,269 @@
+{
+  "slug": "14-dagen-eilanden-ontdekken-en-ontspannen",
+  "title": "14 dagen eilanden ontdekken en ontspannen",
+  "kicker": "Twee weken rond de Cookeilanden",
+  "country": "Cookeilanden",
+  "region": "Oceanië",
+  "durationDays": 14,
+  "durationLabel": "14 dagen",
+  "travelStyle": "ontspannen eilandhoppen",
+  "budget": "moderaat",
+  "budgetNote": "Dagelijkse kosten kunnen variëren afhankelijk van accommodatie en activiteiten, reken op 50-100 euro per dag.",
+  "bestTime": "mei tot oktober voor droger en koeler weer",
+  "startPoint": "Rarotonga",
+  "endPoint": "Mangaia",
+  "coverImage": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-cover.webp",
+  "coverAlt": "Een tweeweekse reis langs de belangrijkste eilanden van de Cookeilanden met afwisseling tussen cultuur, natuur en ontspannen stranden.",
+  "excerpt": "Een tweeweekse reis langs de belangrijkste eilanden van de Cookeilanden met afwisseling tussen cultuur, natuur en ontspannen stranden.",
+  "introHeading": "Eilandhoppen in de Stille Zuidzee",
+  "intro": [
+    "De Cookeilanden bieden een rustige en ongedwongen sfeer met prachtige stranden, heldere lagunes en een rijke Polynesische cultuur. Hier draait het om de eenvoudige dingen: de warmte van de zon, het geluid van de golven en de gastvrijheid van de lokale bevolking.",
+    "Deze route neemt je mee langs vijf eilanden waar je kunt snorkelen, wandelen, lokale tradities kunt ontdekken en genieten van de ongerepte natuur. Afwisseling is er genoeg: van het levendige Rarotonga tot de afgelegen en rustige eilanden verderop.",
+    "Ideaal voor wie wil ontsnappen aan de drukte en zich wil onderdompelen in het eilandleven, maar ook de natuurlijke schoonheid en cultuur wil ervaren."
+  ],
+  "highlights": [
+    "Helderblauwe lagunes en witte stranden van Aitutaki",
+    "Culturele ervaringen en grotten op Atiu",
+    "Rust en natuur op Ma'uke",
+    "Authentiek dorp en fossiele koraalformaties op Mangaia",
+    "Levendige markten en stranden op Rarotonga"
+  ],
+  "stops": [
+    {
+      "id": "rarotonga-1",
+      "number": 1,
+      "name": "Rarotonga",
+      "area": "Hoofdeiland",
+      "coords": [
+        -21.2368312,
+        -159.7774744
+      ],
+      "dayLabel": "Dag 1-4",
+      "nights": 4,
+      "image": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-1.webp",
+      "imageAlt": "Strand en palmbomen op Rarotonga",
+      "description": "Rarotonga is het grootste en meest toegankelijke eiland van de Cookeilanden. Het is het startpunt om te wennen aan het eilandleven en de Polynesische cultuur te ervaren. Het eiland combineert mooie stranden met een groene binnenkant vol bossen en watervallen. Met een scooter of bus kun je gemakkelijk de kust en het binnenland verkennen, terwijl je stopt in kleine dorpjes en bij lokale markten. De markt in Avarua biedt een goede indruk van lokale producten en ambachten.",
+      "activities": [
+        {
+          "title": "Rondrit met scooter",
+          "description": "Verken het eiland op eigen houtje en stop bij stranden, markten en uitzichtpunten.",
+          "price": "15-25 euro per dag"
+        },
+        {
+          "title": "Bezoek aan Avarua markt",
+          "description": "Ontdek lokale producten, souvenirs en proef verse tropische vruchten.",
+          "price": "gratis toegang"
+        },
+        {
+          "title": "Wandeling naar waterval",
+          "description": "Een korte hike naar een waterval in het binnenland met mooie natuur.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Huur een scooter om het eiland in je eigen tempo te verkennen, zeker als je ook de binnenkant wilt ontdekken."
+    },
+    {
+      "id": "aitutaki-2",
+      "number": 2,
+      "name": "Aitutaki",
+      "area": "Lagune-eiland",
+      "coords": [
+        -18.8880292,
+        -159.7842813
+      ],
+      "dayLabel": "Dag 5-8",
+      "nights": 4,
+      "image": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-2.webp",
+      "imageAlt": "Lagune en kleine eilandjes bij Aitutaki",
+      "description": "Aitutaki staat bekend om zijn indrukwekkende lagune met kristalhelder water en verschillende onbewoonde motu’s. Het is hier goed toeven voor liefhebbers van zwemmen, snorkelen en ontspannen op een rustig strand. Een boottocht langs de motu’s is een absolute aanrader: je stopt steeds om te zwemmen en te genieten van de natuur. Het eiland heeft een ontspannen sfeer, minder druk dan Rarotonga, en biedt volop mogelijkheden om tot rust te komen en te genieten van het tropische landschap.",
+      "activities": [
+        {
+          "title": "Boottocht lagune",
+          "description": "Rondvaart langs motu’s met zwem- en snorkelstops op bijzondere plekken.",
+          "price": "40-60 euro per persoon"
+        },
+        {
+          "title": "Snorkelen bij motu’s",
+          "description": "Snorkelen in ondiepe, heldere wateren vlakbij het strand.",
+          "price": "15-25 euro voor snorkelhuur"
+        },
+        {
+          "title": "Strandwandeling",
+          "description": "Geniet van een ontspannen wandeling langs ongerepte stranden.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Boek een boottocht bij een lokaal bedrijf en neem je snorkelset mee voor een optimale ervaring in de lagune."
+    },
+    {
+      "id": "atiu-3",
+      "number": 3,
+      "name": "Atiu",
+      "area": "Oostelijk eiland",
+      "coords": [
+        -19.9971776,
+        -158.1129117
+      ],
+      "dayLabel": "Dag 9-10",
+      "nights": 2,
+      "image": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-3.webp",
+      "imageAlt": "Grottenlandschap op Atiu",
+      "description": "Atiu is een rustig eiland met een ruige natuur en bijzondere grotten waar zeldzame vleermuizen verblijven. Het eiland is minder toeristisch en nodigt uit tot wandelen en het ontdekken van authentieke dorpjes. Lokale gidsen organiseren tours naar de Anatakitaki-grotten waar je ook fossielen kunt zien. De combinatie van natuur, cultuur en stilte maakt Atiu een interessante bestemming voor wie het Cookeilanden-gevoel compleet wil maken.",
+      "activities": [
+        {
+          "title": "Rondleiding Anatakitaki-grotten",
+          "description": "Bezoek grotten met vleermuizen en fossielen onder begeleiding van een lokale gids.",
+          "price": "20-30 euro per persoon"
+        },
+        {
+          "title": "Wandeling door natuur",
+          "description": "Verken het kalkstenen binnenland en de plantaardige omgeving.",
+          "price": "gratis of kleine gidsvergoeding"
+        },
+        {
+          "title": "Bezoek lokale dorpjes",
+          "description": "Leer over de cultuur en tradities van de bewoners.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Neem een lokale gids mee in de grotten voor een veilige en leerzame ervaring."
+    },
+    {
+      "id": "ma-uke-4",
+      "number": 4,
+      "name": "Ma'uke",
+      "area": "Zuidoostelijk eiland",
+      "coords": [
+        -20.160399,
+        -157.3412218
+      ],
+      "dayLabel": "Dag 11-12",
+      "nights": 2,
+      "image": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-4.webp",
+      "imageAlt": "Groene heuvels en strand op Ma'uke",
+      "description": "Ma'uke is een klein, rustig eiland dat nog relatief onontdekt is. Het landschap wordt gekenmerkt door groene heuvels, suikerrietvelden en rustige stranden omringd door een koraalrif. Ma'uke biedt een ontspannen sfeer, perfect voor wie wilt ontsnappen aan de drukte. Bezoekers kunnen hier wandelen langs het platteland, zwemmen in de kalme baaien en de lokale cultuur ontdekken in de kleine dorpjes. Interessant zijn ook de kalkstenen grotten, waar archeologische vondsten zijn gedaan die het verleden van het eiland onthullen.",
+      "activities": [
+        {
+          "title": "Wandelen door het eiland",
+          "description": "Ontdek het rustige platteland, suikerrietvelden en kleine dorpjes.",
+          "price": "gratis"
+        },
+        {
+          "title": "Bezoek aan kalkstenen grotten",
+          "description": "Verken deze bijzondere grotten met archeologische betekenis, eventueel met gids.",
+          "price": "10-15 euro met gids"
+        },
+        {
+          "title": "Zwemmen en snorkelen",
+          "description": "Geniet van de kalme stranden en het heldere water van de lagune.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Neem water en een picknick mee tijdens een dagwandeling om maximaal van het landschap te genieten."
+    },
+    {
+      "id": "mangaia-5",
+      "number": 5,
+      "name": "Mangaia",
+      "area": "Zuidelijk eiland",
+      "coords": [
+        -21.9249915,
+        -157.9212841
+      ],
+      "dayLabel": "Dag 13-14",
+      "nights": 2,
+      "image": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-5.webp",
+      "imageAlt": "Kalkstenen landschap en kust op Mangaia",
+      "description": "Mangaia is het zuidelijkste en een van de oudste vulkanische eilanden van de Cookeilanden. Het eiland voelt afgelegen en authentiek met een rijke geschiedenis en indrukwekkende kalksteenformaties. Bezoekers kunnen fossiele koraalformaties bekijken, de lokale markten bezoeken en wandelen langs de ruige kust. Naast het natuurschoon is er ook aandacht voor de cultuur van het eiland met handwerk en lokale verhalen. Mangaia biedt een rustige afsluiting van de reis, waarbij natuur en traditie samenkomen.",
+      "activities": [
+        {
+          "title": "Bezoek fossiele kalkstenen formaties",
+          "description": "Verken plekken met oude fossielen en bijzondere geologische structuren.",
+          "price": "gratis of kleine vergoeding voor gids"
+        },
+        {
+          "title": "Lokale markt en ambachten",
+          "description": "Ontdek handwerk en ontmoet eilandbewoners die hun cultuur delen.",
+          "price": "gratis"
+        },
+        {
+          "title": "Kustwandeling",
+          "description": "Maak een wandeling langs de ruige kust met uitzicht op de oceaan en de natuur.",
+          "price": "gratis"
+        }
+      ],
+      "tip": "Vraag in het dorp naar lokale verhalen en legendes om het eiland beter te leren kennen."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-1.webp",
+      "alt": "Strand en palmbomen op Rarotonga",
+      "caption": "Rarotonga — Hoofdeiland"
+    },
+    {
+      "src": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-2.webp",
+      "alt": "Lagune en kleine eilandjes bij Aitutaki",
+      "caption": "Aitutaki — Lagune-eiland"
+    },
+    {
+      "src": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-3.webp",
+      "alt": "Grottenlandschap op Atiu",
+      "caption": "Atiu — Oostelijk eiland"
+    },
+    {
+      "src": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-4.webp",
+      "alt": "Groene heuvels en strand op Ma'uke",
+      "caption": "Ma'uke — Zuidoostelijk eiland"
+    },
+    {
+      "src": "/images/posts/14-dagen-eilanden-ontdekken-en-ontspannen-5.webp",
+      "alt": "Kalkstenen landschap en kust op Mangaia",
+      "caption": "Mangaia — Zuidelijk eiland"
+    }
+  ],
+  "practical": [
+    {
+      "label": "Vervoer",
+      "value": "Binnenlandse vluchten tussen de eilanden kosten meestal 50-100 euro per enkele reis."
+    },
+    {
+      "label": "Verblijf",
+      "value": "Guesthouses en kleine hotels variëren van 40-80 euro per nacht."
+    },
+    {
+      "label": "Budget",
+      "value": "Dagelijkse kosten voor eten en activiteiten liggen tussen 50-100 euro."
+    },
+    {
+      "label": "Beste reistijd",
+      "value": "Van mei tot oktober is het droger en iets koeler."
+    },
+    {
+      "label": "Geld en internet",
+      "value": "Lokale winkels accepteren vaak contant geld; wifi is aanwezig bij de meeste accommodaties."
+    }
+  ],
+  "packing": [
+    "Zwemkleding",
+    "Snorkelset of zwembril",
+    "Lichte wandelkleding",
+    "Waterdichte tas",
+    "Zonnebrandcrème",
+    "Hoed of pet",
+    "Insectenspray",
+    "Wandelschoenen of stevige sandalen",
+    "Camera of smartphone voor foto's"
+  ],
+  "closingNote": "De Cookeilanden bieden een afwisselende reis met zowel ontspannen stranddagen als avontuurlijke natuurverkenningen. Met deze route ontdek je verschillende eilanden die elk een eigen karakter en sfeer hebben. Zo krijg je een goed beeld van het rustige en vriendelijke eilandleven. Neem de tijd om te genieten van de lokale cultuur en de natuurlijke schoonheid.",
+  "continent": "oceanie",
+  "author": "Redactie",
+  "generated": true,
+  "createdAt": "2026-11-30",
+  "topicKey": "cookeilanden:reisroute:2-weken",
+  "imageCredit": {
+    "name": "ChiemSeherin",
+    "url": "https://pixabay.com/photos/kenroku-en-garden-japanese-garden-9492642/",
+    "source": "Pixabay"
+  }
+}
